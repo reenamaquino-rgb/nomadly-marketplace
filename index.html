@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nomad Marketplace Malta — Curated Travel &amp; Lifestyle Services | Nomadly</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{--sage:#5a6f4f;--sage-dark:#4a5c42;--sage-light:#e8efe4;--gold:#c5a572;--gold-dark:#b8975e;--gold-light:#f5eed9;--cream:#faf8f5;--warm-gray:#f5f3ee;--text:#2d3a28;--text-muted:#566755;--border:#e8e5de;--coin:#d4a017;--coin-light:#fef9e7;--red:#dc2626;--nt:#2a7a8c;--ntl:#e0f4f7;--ntd:#1f6070}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Manrope',sans-serif;background:var(--cream);min-height:100vh;color:var(--text)}
+.nm-nav{background:rgba(255,255,255,.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:1000;padding:0 5%}
+.nm-nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;max-width:1400px;margin:0 auto}
+.nm-nav-logo{cursor:pointer;display:flex;align-items:center}.nm-nav-logo img{height:40px;object-fit:contain}
+.nm-nav-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nm-nav-btn{background:transparent;color:var(--text-muted);border:none;padding:8px 18px;border-radius:25px;font-weight:600;font-size:.85rem;cursor:pointer;font-family:'Manrope',sans-serif;transition:all .2s;text-decoration:none}
+.nm-nav-btn:hover{background:var(--sage-light);color:var(--sage)}
+.nm-btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;border:none;padding:10px 24px;border-radius:30px;font-weight:700;font-size:.85rem;cursor:pointer;font-family:'Manrope',sans-serif;text-decoration:none;display:inline-block}
+.nm-hamburger{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;padding:8px;color:var(--text)}
+.nm-hero{position:relative;min-height:85vh;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(165deg,var(--sage-dark) 0%,var(--sage) 40%,#7a9470 100%)}
+.nm-hero-glow{position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.nm-hero-content{position:relative;z-index:1;text-align:center;padding:0 5%;max-width:900px}
+.nm-hero-tag{color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:5px;text-transform:uppercase;margin-bottom:16px;opacity:.9}
+.nm-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.5rem,5.5vw,4.2rem);color:#fff;line-height:1.15;margin-bottom:24px;font-weight:600}
+.nm-hero p.sub{color:rgba(255,255,255,.85);font-size:1.15rem;line-height:1.7;margin:0 auto 40px;max-width:600px}
+.nm-hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.nm-btn-hero-gold{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;border:none;padding:16px 40px;border-radius:50px;font-weight:700;font-size:1rem;cursor:pointer;font-family:'Manrope',sans-serif;text-decoration:none;display:inline-block}
+.nm-btn-hero-glass{background:rgba(255,255,255,.12);color:#fff;border:2px solid rgba(255,255,255,.3);padding:16px 40px;border-radius:50px;font-weight:700;font-size:1rem;cursor:pointer;backdrop-filter:blur(10px);font-family:'Manrope',sans-serif;text-decoration:none;display:inline-block}
+.nm-hero-wave{position:absolute;bottom:-1px;left:0;width:100%}
+.nm-features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:0 auto;padding:40px 5% 80px}
+.nm-feat{background:#fff;border-radius:20px;padding:32px;border:2px solid var(--border);text-align:center;transition:.3s}
+.nm-feat:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.nm-feat-icon{margin-bottom:16px;display:flex;justify-content:center}
+.nm-feat-icon svg{width:48px;height:48px}
+.nm-feat h3{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:8px}
+.nm-feat p{font-size:.88rem;color:var(--text-muted);line-height:1.55}
+.nm-section{padding:40px 5% 60px;max-width:1400px;margin:0 auto}
+.nm-section-head{text-align:center;margin-bottom:40px}
+.nm-section-tag{color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+.nm-section-title{font-family:'Playfair Display',serif;font-size:2rem;color:var(--text);font-weight:600}
+.nm-services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.nm-service-card{background:#fff;border-radius:20px;padding:28px 20px;cursor:pointer;transition:all .3s;border:2px solid var(--border);text-align:center}
+.nm-service-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 12px 35px rgba(0,0,0,.1)}
+.nm-service-card:hover .svc-icon svg{fill:var(--gold)}
+.nm-service-card:hover .svc-icon{background:var(--gold-light);border-color:var(--gold)}
+.svc-icon{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;background:var(--cream);border:2px solid var(--border);transition:all .3s}
+.svc-icon svg{width:28px;height:28px;fill:var(--gold);transition:fill .3s}
+.nm-service-card h3{font-size:.95rem;font-weight:700;color:var(--sage);margin-bottom:4px}
+.nm-service-card p{font-size:.78rem;color:var(--text-muted);line-height:1.4}
+.nm-cities{background:#fff;padding:60px 5%;text-align:center}
+.nm-cities h2{font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:8px}
+.nm-cities>p{color:var(--text-muted);margin-bottom:32px;font-size:.95rem}
+.nm-city-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;max-width:1200px;margin:0 auto}
+.nm-city{position:relative;border-radius:16px;overflow:hidden;text-decoration:none;color:#fff;font-weight:700;transition:.3s;border:3px solid transparent;aspect-ratio:4/3}
+.nm-city img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.nm-city-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;z-index:2}
+.nm-city-name{font-size:1.1rem;font-weight:800;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.nm-city-tag{font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:20px;text-shadow:none}
+.nm-city.active{border-color:var(--gold)}.nm-city.active::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%,rgba(90,111,79,.55) 100%);z-index:1}
+.nm-city.active .nm-city-tag{background:var(--gold);color:#fff}
+.nm-city.active:hover{transform:translateY(-4px)}
+.nm-city.locked{cursor:default}.nm-city.locked img{filter:grayscale(100%) brightness(.85)}
+.nm-city.locked::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,.35);z-index:1}
+.nm-city.locked .nm-city-tag{background:rgba(255,255,255,.25);color:rgba(255,255,255,.8)}
+.nm-stats{padding:30px 5% 60px;max-width:1400px;margin:0 auto}
+.nm-stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.nm-stat-card{text-align:center;padding:24px;background:#fff;border-radius:20px;box-shadow:0 2px 15px rgba(0,0,0,.04)}
+.nm-stat-num{font-size:2rem;font-weight:800;color:var(--gold);margin-bottom:4px;font-family:'Playfair Display',serif}
+.nm-stat-label{font-size:.85rem;font-weight:600;color:var(--text-muted)}
+.nm-cta{text-align:center;padding:60px 5%;max-width:800px;margin:0 auto}
+.nm-cta h2{font-family:'Playfair Display',serif;font-size:2rem;margin-bottom:12px}
+.nm-cta>p{color:var(--text-muted);margin-bottom:32px}
+.nm-cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:600px;margin:0 auto}
+.nm-cta-card{background:#fff;border:2px solid var(--border);border-radius:20px;padding:28px;text-align:center;text-decoration:none;color:var(--text);transition:.3s;display:block}
+.nm-cta-card:hover{border-color:var(--gold);box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.nm-cta-card h3{font-size:1rem;margin:12px 0 8px}
+.nm-cta-card p{font-size:.82rem;color:var(--text-muted)}
+.nm-eco{background:linear-gradient(170deg,var(--sage-dark) 0%,var(--sage) 50%,#6b8560 100%);color:#fff;padding:80px 5%}
+.nm-eco-inner{max-width:1100px;margin:0 auto}
+.nm-eco h2{font-family:'Playfair Display',serif;font-size:2.2rem;margin-bottom:8px;text-align:center}
+.nm-eco .sub{text-align:center;font-size:1rem;opacity:.85;max-width:700px;margin:0 auto 48px;line-height:1.6}
+.nm-eco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:40px}
+.nm-eco-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:28px;backdrop-filter:blur(10px);transition:.3s}
+.nm-eco-card:hover{background:rgba(255,255,255,.16);transform:translateY(-3px)}
+.nm-eco-card svg{width:36px;height:36px;margin-bottom:14px}
+.nm-eco-card h4{font-family:'Playfair Display',serif;font-size:1.05rem;margin-bottom:8px}
+.nm-eco-card p{font-size:.84rem;opacity:.85;line-height:1.55}
+.nm-eco-bottom{text-align:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.15)}
+.nm-eco-bottom p{font-size:.95rem;opacity:.85;line-height:1.6;max-width:750px;margin:0 auto 24px}
+.nm-eco-btn{display:inline-block;background:var(--gold);color:#fff;padding:14px 36px;border-radius:30px;font-weight:700;font-size:1rem;font-family:'Manrope',sans-serif;border:none;cursor:pointer}
+.nm-marketplace{max-width:1400px;margin:0 auto;padding:40px 5%}
+.nm-filters{background:#fff;border-radius:20px;padding:20px 30px;margin-bottom:24px;box-shadow:0 4px 20px rgba(0,0,0,.06);border:2px solid var(--border)}
+.nm-filters-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.nm-filters-head h3{font-size:1.1rem;font-weight:700;color:var(--sage)}
+.nm-btn-clear{background:var(--sage);color:#fff;border:none;padding:8px 20px;border-radius:20px;font-size:.8rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif}
+.nm-filters-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.nm-filter-label{display:block;font-size:.8rem;font-weight:700;color:var(--sage);margin-bottom:8px}
+.nm-filter-select,.nm-filter-input{width:100%;padding:11px 14px;border:2px solid var(--border);border-radius:12px;font-size:.9rem;font-family:'Manrope',sans-serif;background:var(--cream);color:var(--text)}
+.nm-esb{background:linear-gradient(135deg,var(--ntd) 0%,var(--nt) 60%,#3a9ab0 100%);border-radius:20px;padding:28px 32px;margin-bottom:32px;display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 8px 30px rgba(42,122,140,.28);border:1px solid rgba(255,255,255,.15);position:relative;overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s}
+.nm-esb:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(42,122,140,.38)}
+.nm-esb::before{content:'';position:absolute;top:-50px;right:-50px;width:220px;height:220px;background:rgba(255,255,255,.06);border-radius:50%}
+.nm-esb::after{content:'';position:absolute;bottom:-70px;right:100px;width:180px;height:180px;background:rgba(255,255,255,.04);border-radius:50%}
+.nm-esb-left{display:flex;align-items:center;gap:20px;z-index:1;flex:1}
+.nm-esb-icon{width:64px;height:64px;background:rgba(255,255,255,.18);border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:2rem;flex-shrink:0;border:1px solid rgba(255,255,255,.25)}
+.nm-esb-text h3{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;color:#fff;margin-bottom:5px}
+.nm-esb-text p{font-size:.88rem;color:rgba(255,255,255,.82);line-height:1.55;max-width:480px}
+.nm-esb-tags{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}
+.nm-esb-tag{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;padding:3px 11px;border-radius:20px;font-size:.7rem;font-weight:700}
+.nm-esb-btn{background:#fff;color:var(--ntd);border:none;padding:15px 28px;border-radius:50px;font-weight:800;font-size:.9rem;cursor:pointer;font-family:'Manrope',sans-serif;white-space:nowrap;flex-shrink:0;z-index:1;display:flex;align-items:center;gap:8px;box-shadow:0 4px 15px rgba(0,0,0,.15);transition:all .2s}
+.nm-esb-btn:hover{background:var(--ntl);transform:scale(1.04)}
+.nm-estays-hero{background:linear-gradient(160deg,var(--ntd) 0%,var(--nt) 50%,#3da0b8 100%);border-radius:24px;padding:48px 40px;margin-bottom:40px;text-align:center;position:relative;overflow:hidden;box-shadow:0 12px 40px rgba(42,122,140,.3)}
+.nm-estays-hero::before{content:'';position:absolute;top:-80px;left:-80px;width:300px;height:300px;background:rgba(255,255,255,.05);border-radius:50%}
+.nm-estays-hero::after{content:'';position:absolute;bottom:-100px;right:-60px;width:350px;height:350px;background:rgba(255,255,255,.04);border-radius:50%}
+.nm-estays-hero-inner{position:relative;z-index:1}
+.nm-estays-back{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:8px 20px;border-radius:30px;font-size:.82rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif;margin-bottom:24px;display:inline-flex;align-items:center;gap:6px}
+.nm-estays-hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3rem);color:#fff;margin-bottom:12px;font-weight:600}
+.nm-estays-hero p.ep{color:rgba(255,255,255,.85);font-size:1rem;line-height:1.65;max-width:600px;margin:0 auto 24px}
+.nm-estays-pills{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.nm-estays-pill{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:8px 18px;border-radius:30px;font-size:.82rem;font-weight:700}
+.nm-estays-filters{background:#fff;border-radius:20px;padding:24px 28px;margin-bottom:32px;border:2px solid #cde9ef;box-shadow:0 4px 20px rgba(42,122,140,.08)}
+.nm-estays-fhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.nm-estays-fhead h3{font-size:1rem;font-weight:700;color:var(--nt)}
+.nm-btn-clear-teal{background:var(--nt);color:#fff;border:none;padding:7px 18px;border-radius:20px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif}
+.nm-ef-label{display:block;font-size:.78rem;font-weight:700;color:var(--nt);margin-bottom:7px}
+.nm-eselect,.nm-einput{width:100%;padding:10px 14px;border:2px solid #cde9ef;border-radius:12px;font-size:.88rem;font-family:'Manrope',sans-serif;background:var(--cream);color:var(--text)}
+.nm-ecard{background:#fff;border-radius:20px;overflow:hidden;cursor:pointer;transition:all .3s;border:2px solid transparent;box-shadow:0 4px 15px rgba(0,0,0,.06)}
+.nm-ecard:hover{transform:translateY(-6px);border-color:var(--nt);box-shadow:0 12px 35px rgba(42,122,140,.18)}
+.nm-ecard-img{position:relative;height:210px;overflow:hidden;background:var(--warm-gray)}
+.nm-ecard-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.nm-ecard:hover .nm-ecard-img img{transform:scale(1.08)}
+.nm-ecard-type{position:absolute;top:12px;left:12px;background:var(--nt);color:#fff;padding:4px 12px;border-radius:10px;font-size:.72rem;font-weight:700}
+.nm-ecard-vfy{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);color:var(--ntd);padding:4px 10px;border-radius:10px;font-size:.72rem;font-weight:700}
+.nm-ecard-body{padding:20px}
+.nm-ecard-body h3{font-size:1.05rem;font-weight:700;color:var(--ntd);margin-bottom:6px}
+.nm-ecard-loc{font-size:.82rem;color:var(--text-muted);margin-bottom:12px}
+.nm-ecard-pricing{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.nm-ecard-pb{background:var(--ntl);border-radius:10px;padding:10px;text-align:center}
+.nm-ecard-pb .lbl{font-size:.68rem;font-weight:700;color:var(--nt);text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}
+.nm-ecard-pb .amt{font-size:1.2rem;font-weight:800;color:var(--ntd)}
+.nm-ecard-pb .per{font-size:.7rem;color:var(--text-muted)}
+.nm-ecard-feats{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px}
+.nm-ecard-ft{font-size:.72rem;background:#f0fdf4;color:#166534;padding:3px 10px;border-radius:20px;font-weight:600;border:1px solid #bbf7d0}
+.nm-ecard-avail{display:flex;align-items:center;gap:6px;margin-bottom:10px;font-size:.78rem;color:var(--text-muted)}
+.nm-ecard-avail .dot{width:8px;height:8px;border-radius:50%;background:#16a34a;display:inline-block}
+.nm-ecard-cta{background:linear-gradient(135deg,var(--nt),var(--ntd));color:#fff;padding:11px;border-radius:10px;text-align:center;font-weight:700;font-size:.82rem}
+.nm-cat-section{margin-bottom:50px}
+.nm-cat-header{display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-bottom:14px;border-bottom:3px solid var(--border)}
+.nm-cat-icon{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--gold),var(--gold-dark));display:flex;align-items:center;justify-content:center;font-size:1.8rem}
+.nm-cat-header h2{font-size:1.5rem;font-weight:700;color:var(--sage)}
+.nm-cat-header span{font-size:.85rem;color:var(--text-muted)}
+.nm-cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:24px}
+.nm-pcard{background:#fff;border-radius:20px;overflow:hidden;cursor:pointer;transition:all .3s;border:2px solid transparent;box-shadow:0 4px 15px rgba(0,0,0,.06)}
+.nm-pcard:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 12px 35px rgba(0,0,0,.12)}
+.nm-pcard-img{position:relative;height:200px;overflow:hidden;background:var(--warm-gray)}
+.nm-pcard-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.nm-pcard:hover .nm-pcard-img img{transform:scale(1.08)}
+.nm-pcard-rating{position:absolute;top:12px;right:12px;background:rgba(197,165,114,.92);backdrop-filter:blur(8px);color:#fff;padding:5px 10px;border-radius:10px;font-weight:700;font-size:.8rem}
+.nm-pcard-body{padding:22px}
+.nm-pcard-body h3{font-size:1.15rem;font-weight:700;color:var(--sage);margin-bottom:10px}
+.nm-pcard-city{font-size:.85rem;color:var(--text-muted);margin-bottom:12px}
+.nm-pcard-price{font-size:1.4rem;font-weight:800;color:var(--gold);margin-bottom:4px}
+.nm-pcard-price span{font-size:.8rem;font-weight:500;color:var(--text-muted)}
+.nm-badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:.75rem;font-weight:700;margin:8px 0 14px}
+.nm-badge-budget{background:#dcfce7;color:#166534}
+.nm-badge-midrange{background:#dbeafe;color:#1e40af}
+.nm-badge-premium{background:#f3e8ff;color:#6b21a8}
+.nm-badge-luxury{background:#fce7f3;color:#9f1239}
+.nm-pcard-features{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.nm-feat-tag{font-size:.75rem;background:var(--sage-light);color:var(--sage);padding:4px 10px;border-radius:20px;font-weight:600}
+.nm-pcard-cta{background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;padding:12px;border-radius:12px;text-align:center;font-weight:700;font-size:.85rem}
+.nm-detail{max-width:1100px;margin:0 auto;padding:40px 5%}
+.nm-btn-back{background:none;border:none;color:var(--text-muted);font-size:.9rem;font-weight:600;cursor:pointer;margin-bottom:24px;font-family:'Manrope',sans-serif}
+.nm-detail-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+.nm-detail-img{width:100%;height:380px;object-fit:cover;border-radius:24px;margin-bottom:24px}
+.nm-detail h1{font-family:'Playfair Display',serif;font-size:2.2rem;color:var(--text);margin-bottom:12px}
+.nm-detail-meta{display:flex;gap:16px;margin-bottom:20px;flex-wrap:wrap}
+.nm-detail-meta span{font-size:.9rem;color:var(--text-muted);font-weight:600}
+.nm-detail-meta .gold{color:var(--gold);font-weight:700}
+.nm-detail-desc{font-size:1rem;color:var(--text-muted);line-height:1.8;margin-bottom:30px}
+.nm-detail-features{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+.nm-detail-features span{background:var(--sage-light);color:var(--sage);padding:6px 14px;border-radius:20px;font-size:.8rem;font-weight:600}
+.nm-svc-card{background:#fff;border:2px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:12px}
+.nm-svc-card-img{width:100%;height:120px;object-fit:cover;background:var(--warm-gray)}
+.nm-svc-card-body{padding:14px 18px}
+.nm-svc-card-body .name{font-weight:700;font-size:.95rem;color:var(--text);margin-bottom:4px}
+.nm-svc-card-body .desc{font-size:.8rem;color:var(--text-muted);line-height:1.5;margin-bottom:8px}
+.nm-svc-card-body .price{font-weight:800;color:var(--gold);font-size:1.1rem}
+.nm-svc-row{background:#fff;border:2px solid var(--border);border-radius:14px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.nm-svc-row .name{font-weight:600}.nm-svc-row .price{font-weight:800;color:var(--gold);font-size:1.1rem}
+.nm-enquiry-box{position:sticky;top:90px;background:#fff;border-radius:24px;padding:30px;box-shadow:0 8px 30px rgba(0,0,0,.08);border:2px solid var(--border)}
+.nm-enquiry-box h3{font-size:1.3rem;font-weight:700;color:var(--sage);margin-bottom:6px}
+.nm-enquiry-box .sub{font-size:.85rem;color:var(--text-muted);margin-bottom:24px}
+.nm-pub-reviews{margin-top:40px;padding-top:30px;border-top:3px solid var(--border)}
+.nm-pub-reviews h2{font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--text);margin-bottom:20px}
+.nm-pub-rev{background:#fff;border:2px solid var(--border);border-radius:16px;padding:20px;margin-bottom:12px}
+.nm-pub-rev-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.nm-pub-rev-author{display:flex;align-items:center;gap:10px}
+.nm-pub-rev-avatar{width:40px;height:40px;border-radius:50%;background:var(--sage-light);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--sage)}
+.nm-pub-rev-text{font-size:.92rem;color:var(--text-muted);line-height:1.7;font-style:italic;margin-bottom:8px}
+.nm-add-review-box{background:#fff;border:2px dashed var(--border);border-radius:16px;padding:24px;margin-top:16px}
+.nm-star-picker{display:flex;gap:4px;margin-bottom:12px}
+.nm-star-picker span{font-size:1.8rem;cursor:pointer;color:var(--border);transition:color .2s}
+.nm-star-picker span.active{color:var(--gold)}
+.nm-form-group{margin-bottom:16px}
+.nm-form-label{display:block;font-size:.8rem;font-weight:700;color:var(--sage);margin-bottom:6px}
+.nm-form-input,.nm-form-select,.nm-form-textarea{width:100%;padding:11px 14px;border:2px solid var(--border);border-radius:12px;font-size:.9rem;font-family:'Manrope',sans-serif;background:var(--cream)}
+.nm-form-textarea{resize:vertical}
+.nm-form-input:focus,.nm-form-select:focus,.nm-form-textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(197,165,114,.15)}
+.nm-btn-submit{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;padding:15px;border-radius:14px;border:none;font-weight:700;font-size:1rem;cursor:pointer;margin-top:8px;font-family:'Manrope',sans-serif}
+.nm-btn-submit-teal{width:100%;background:linear-gradient(135deg,var(--nt),var(--ntd));color:#fff;padding:15px;border-radius:14px;border:none;font-weight:700;font-size:1rem;cursor:pointer;margin-top:8px;font-family:'Manrope',sans-serif}
+.nm-seo-content{margin-top:60px;padding:48px;background:#fff;border-radius:20px;border:2px solid var(--border)}
+.nm-seo-content h2{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--sage);margin-bottom:20px}
+.nm-seo-content h3{font-size:1.05rem;color:var(--sage);margin:20px 0 10px;font-weight:700}
+.nm-seo-content p{font-size:.92rem;color:var(--text-muted);line-height:1.9;margin-bottom:14px}
+.nm-seo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:24px}
+.nm-seo-box{padding:24px;border-radius:14px}
+.nm-empty{text-align:center;padding:80px 20px;background:#fff;border-radius:20px}
+.nm-empty .icon{font-size:4rem;margin-bottom:16px}
+.nm-empty h3{font-size:1.5rem;font-weight:700;color:var(--sage);margin-bottom:10px}
+.nm-empty p{color:var(--text-muted);margin-bottom:24px}
+.nm-toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);color:#fff;padding:14px 28px;border-radius:16px;font-weight:600;font-size:.9rem;z-index:9999;box-shadow:0 8px 30px rgba(0,0,0,.2);font-family:'Manrope',sans-serif;max-width:90%;display:none}
+.nm-toast.success{background:var(--sage)}.nm-toast.error{background:#dc2626}.nm-toast.show{display:block}
+.nm-sent-state{text-align:center;padding:40px 0}
+.nm-sent-state .icon{font-size:4rem;margin-bottom:16px}
+.nm-sent-state h3{font-size:1.5rem;font-weight:700;color:var(--sage);margin-bottom:10px}
+.nm-page{display:none}.nm-page.active{display:block}
+@media(max-width:768px){
+.nm-hamburger{display:block}
+.nm-nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:#fff;flex-direction:column;padding:16px;border-bottom:2px solid var(--border);box-shadow:0 8px 20px rgba(0,0,0,.1);z-index:999}
+.nm-nav-links.show{display:flex}
+.nm-features{grid-template-columns:1fr}
+.nm-city-grid{grid-template-columns:repeat(3,1fr)}
+.nm-stats-grid{grid-template-columns:repeat(2,1fr)}
+.nm-services-grid{grid-template-columns:repeat(3,1fr)!important;gap:10px!important}
+.nm-cta-grid{grid-template-columns:1fr}
+.nm-eco-grid{grid-template-columns:1fr}
+.nm-detail-grid{grid-template-columns:1fr}
+.nm-enquiry-box{position:static;margin-top:24px}
+.nm-cards-grid{grid-template-columns:1fr!important}
+.nm-filters-grid{grid-template-columns:1fr 1fr!important}
+.nm-esb{flex-direction:column;text-align:center}
+.nm-esb-left{flex-direction:column}
+.nm-esb-tags{justify-content:center}
+.nm-esb-btn{width:100%;justify-content:center}
+.nm-estays-hero{padding:32px 20px}
+.nm-detail-img{height:220px!important}
+}
+@media(max-width:480px){
+.nm-city-grid{grid-template-columns:1fr 1fr}
+.nm-services-grid{grid-template-columns:repeat(2,1fr)!important}
+.nm-filters-grid{grid-template-columns:1fr!important}
+}
+
+/* ── CART SYSTEM ── */
+.nm-cart-fab{position:fixed;bottom:28px;right:28px;z-index:2000;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;border:none;width:60px;height:60px;border-radius:50%;font-size:1.4rem;cursor:pointer;box-shadow:0 6px 24px rgba(197,165,114,.5);display:flex;align-items:center;justify-content:center;transition:transform .2s}
+.nm-cart-fab:hover{transform:scale(1.08)}
+.nm-cart-badge{position:absolute;top:-4px;right:-4px;background:#dc2626;color:#fff;border-radius:50%;width:20px;height:20px;font-size:.65rem;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+.nm-cart-badge.hide{display:none}
+.nm-cart-drawer{position:fixed;top:0;right:0;height:100%;width:420px;max-width:100vw;background:#fff;z-index:3000;box-shadow:-8px 0 40px rgba(0,0,0,.15);transform:translateX(100%);transition:transform .35s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column}
+.nm-cart-drawer.open{transform:translateX(0)}
+.nm-cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:2999;opacity:0;pointer-events:none;transition:opacity .3s}
+.nm-cart-overlay.open{opacity:1;pointer-events:all}
+.nm-cart-head{padding:24px;border-bottom:2px solid var(--border);display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+.nm-cart-head h3{font-size:1.2rem;font-weight:700;color:var(--sage)}
+.nm-cart-close{background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--text-muted);padding:4px}
+.nm-cart-body{flex:1;overflow-y:auto;padding:20px}
+.nm-cart-empty{text-align:center;padding:60px 20px;color:var(--text-muted)}
+.nm-cart-empty .icon{font-size:3rem;margin-bottom:12px}
+.nm-cart-item{background:var(--cream);border:2px solid var(--border);border-radius:16px;padding:16px;margin-bottom:12px;position:relative}
+.nm-cart-item-top{display:flex;align-items:flex-start;gap:12px}
+.nm-cart-item-img{width:60px;height:60px;border-radius:10px;object-fit:cover;flex-shrink:0;background:var(--warm-gray)}
+.nm-cart-item-info{flex:1}
+.nm-cart-item-partner{font-size:.72rem;font-weight:700;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px}
+.nm-cart-item-name{font-size:.95rem;font-weight:700;color:var(--sage);margin:2px 0 6px}
+.nm-cart-item-price{font-size:1.1rem;font-weight:800;color:var(--gold)}
+.nm-cart-item-remove{position:absolute;top:12px;right:12px;background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:1rem;padding:4px;line-height:1}
+.nm-cart-item-remove:hover{color:#dc2626}
+.nm-cart-item-meta{margin-top:10px;font-size:.78rem;color:var(--text-muted);display:flex;gap:12px;flex-wrap:wrap}
+.nm-cart-item-status{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:20px;font-size:.7rem;font-weight:700;margin-top:8px}
+.nm-cart-item-status.pending{background:#fef3c7;color:#92400e}
+.nm-cart-item-status.confirmed{background:#dcfce7;color:#166534}
+.nm-cart-foot{padding:20px;border-top:2px solid var(--border);flex-shrink:0}
+.nm-cart-summary{background:var(--cream);border-radius:14px;padding:16px;margin-bottom:16px}
+.nm-cart-summary-row{display:flex;justify-content:space-between;align-items:center;font-size:.88rem;margin-bottom:8px;color:var(--text-muted)}
+.nm-cart-summary-row.total{font-size:1rem;font-weight:700;color:var(--text);border-top:1px solid var(--border);padding-top:8px;margin-top:8px}
+.nm-cart-summary-row.deposit{font-size:1.1rem;font-weight:800;color:var(--gold)}
+.nm-cart-summary-note{font-size:.72rem;color:var(--text-muted);text-align:center;margin-top:8px;line-height:1.5}
+.nm-btn-checkout{width:100%;background:linear-gradient(135deg,var(--gold),var(--gold-dark));color:#fff;padding:15px;border-radius:14px;border:none;font-weight:800;font-size:1rem;cursor:pointer;font-family:'Manrope',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px}
+.nm-btn-checkout:disabled{background:#d1d5db;cursor:not-allowed;box-shadow:none}
+.nm-btn-checkout.waiting{background:linear-gradient(135deg,#f59e0b,#d97706)}
+.nm-cart-confirm-note{background:#fef3c7;border:2px solid #fcd34d;border-radius:12px;padding:12px 14px;font-size:.78rem;color:#92400e;line-height:1.55;margin-bottom:14px;display:none}
+.nm-cart-confirm-note.show{display:block}
+/* Add to cart btn */
+.nm-btn-atc{background:linear-gradient(135deg,var(--sage),var(--sage-dark));color:#fff;border:none;padding:9px 18px;border-radius:10px;font-size:.8rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif;display:inline-flex;align-items:center;gap:6px;margin-top:8px;transition:all .2s}
+.nm-btn-atc:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(90,111,79,.35)}
+.nm-btn-atc.in-cart{background:linear-gradient(135deg,#16a34a,#15803d)}
+/* Checkout modal */
+.nm-checkout-modal{position:fixed;inset:0;z-index:5000;display:none;align-items:center;justify-content:center;padding:20px}
+.nm-checkout-modal.open{display:flex}
+.nm-checkout-bg{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.nm-checkout-box{position:relative;background:#fff;border-radius:24px;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+.nm-checkout-header{padding:28px 28px 0;border-bottom:2px solid var(--border);padding-bottom:20px;display:flex;align-items:center;justify-content:space-between}
+.nm-checkout-header h2{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--sage)}
+.nm-checkout-close{background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--text-muted)}
+.nm-checkout-body{padding:24px 28px}
+.nm-checkout-items{margin-bottom:20px}
+.nm-checkout-item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);font-size:.9rem}
+.nm-checkout-item:last-child{border-bottom:none}
+.nm-checkout-breakdown{background:var(--warm-gray);border-radius:14px;padding:16px;margin-bottom:20px}
+.nm-checkout-breakdown-row{display:flex;justify-content:space-between;font-size:.88rem;color:var(--text-muted);margin-bottom:8px}
+.nm-checkout-breakdown-row.subtotal{color:var(--text);font-weight:600}
+.nm-checkout-breakdown-row.fee{color:var(--text-muted)}
+.nm-checkout-breakdown-row.deposit-line{font-size:1.1rem;font-weight:800;color:var(--gold);border-top:2px solid var(--border);padding-top:10px;margin-top:4px}
+.nm-checkout-breakdown-note{font-size:.75rem;color:var(--text-muted);margin-top:10px;line-height:1.5;padding-top:8px;border-top:1px dashed var(--border)}
+.nm-stripe-mock{background:var(--cream);border:2px solid var(--border);border-radius:14px;padding:20px;margin-bottom:20px}
+.nm-stripe-mock h4{font-size:.88rem;font-weight:700;color:var(--sage);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.nm-stripe-field{background:#fff;border:2px solid var(--border);border-radius:10px;padding:12px 14px;margin-bottom:10px;font-size:.88rem;color:var(--text-muted);display:flex;align-items:center;gap:8px}
+.nm-stripe-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nm-btn-pay{width:100%;background:linear-gradient(135deg,#1a56db,#1e40af);color:#fff;padding:16px;border-radius:14px;border:none;font-weight:800;font-size:1.05rem;cursor:pointer;font-family:'Manrope',sans-serif;display:flex;align-items:center;justify-content:center;gap:10px}
+.nm-pay-success{text-align:center;padding:40px 20px}
+.nm-pay-success .icon{font-size:4rem;margin-bottom:16px}
+.nm-pay-success h3{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--sage);margin-bottom:10px}
+.nm-pay-success p{color:var(--text-muted);line-height:1.7;margin-bottom:6px;font-size:.92rem}
+
+/* ── AUTH MODAL ── */
+.nm-auth-modal{position:fixed;inset:0;z-index:6000;display:none;align-items:center;justify-content:center;padding:20px}
+.nm-auth-modal.open{display:flex}
+.nm-auth-bg{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+.nm-auth-box{position:relative;background:#fff;border-radius:24px;width:100%;max-width:440px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.nm-auth-header{padding:28px 28px 0}
+.nm-auth-tabs{display:flex;gap:0;border-bottom:2px solid var(--border);margin-bottom:24px}
+.nm-auth-tab{flex:1;padding:12px;text-align:center;font-weight:700;font-size:.9rem;cursor:pointer;border:none;background:none;color:var(--text-muted);border-bottom:3px solid transparent;margin-bottom:-2px;font-family:'Manrope',sans-serif;transition:.2s}
+.nm-auth-tab.active{color:var(--sage);border-bottom-color:var(--sage)}
+.nm-auth-body{padding:0 28px 28px}
+.nm-auth-close{position:absolute;top:16px;right:16px;background:none;border:none;font-size:1.2rem;cursor:pointer;color:var(--text-muted);z-index:1}
+.nm-auth-or{text-align:center;color:var(--text-muted);font-size:.8rem;margin:14px 0;position:relative}
+.nm-auth-or::before,.nm-auth-or::after{content:'';position:absolute;top:50%;width:42%;height:1px;background:var(--border)}
+.nm-auth-or::before{left:0}.nm-auth-or::after{right:0}
+.nm-btn-google{width:100%;background:#fff;border:2px solid var(--border);color:var(--text);padding:12px;border-radius:12px;font-weight:700;font-size:.9rem;cursor:pointer;font-family:'Manrope',sans-serif;display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:14px;transition:.2s}
+.nm-btn-google:hover{border-color:var(--sage);background:var(--sage-light)}
+.nm-btn-google svg{width:20px;height:20px}
+.nm-auth-error{background:#fef2f2;border:1px solid #fecaca;color:#dc2626;border-radius:10px;padding:10px 14px;font-size:.82rem;margin-bottom:14px;display:none}
+.nm-auth-error.show{display:block}
+/* Nav user area */
+.nm-nav-user{display:flex;align-items:center;gap:10px}
+.nm-nav-avatar{width:34px;height:34px;border-radius:50%;background:var(--sage);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;cursor:pointer;border:2px solid var(--sage-light);overflow:hidden}
+.nm-nav-avatar img{width:100%;height:100%;object-fit:cover}
+.nm-nav-dropdown{position:absolute;top:60px;right:5%;background:#fff;border:2px solid var(--border);border-radius:16px;padding:8px;min-width:200px;box-shadow:0 8px 30px rgba(0,0,0,.12);z-index:999;display:none}
+.nm-nav-dropdown.open{display:block}
+.nm-nav-dd-item{padding:10px 14px;border-radius:10px;cursor:pointer;font-size:.88rem;font-weight:600;display:flex;align-items:center;gap:8px}
+.nm-nav-dd-item:hover{background:var(--sage-light);color:var(--sage)}
+.nm-nav-dd-divider{height:1px;background:var(--border);margin:4px 8px}
+.nm-nav-dd-name{padding:10px 14px;font-size:.82rem;color:var(--text-muted);font-weight:500}
+</style>
+  <!-- Firebase -->
+  <script type="module">
+    import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
+    import { getAuth, onAuthStateChanged, signInWithPopup, signInWithRedirect,
+             getRedirectResult, signInWithEmailAndPassword,
+             createUserWithEmailAndPassword, signOut, GoogleAuthProvider, updateProfile }
+      from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+    import { getFirestore, collection, doc, addDoc, setDoc, getDoc, getDocs,
+             query, where, orderBy, serverTimestamp, onSnapshot, updateDoc }
+      from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDNp-eXpHkeoPXJ4S_gH9vPVyWHfR9P_eE",
+      authDomain: "nomadly-marketplace.firebaseapp.com",
+      projectId: "nomadly-marketplace",
+      storageBucket: "nomadly-marketplace.firebasestorage.app",
+      messagingSenderId: "301200900745",
+      appId: "1:301200900745:web:d1e1d1e38c6d298449fc58",
+      measurementId: "G-DGP48054NM"
+    };
+
+    const app  = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db   = getFirestore(app);
+    const gProvider = new GoogleAuthProvider();
+
+    // Expose to global scope for use in non-module script
+    window._fb = { auth, db, gProvider,
+      signInWithPopup, signInWithRedirect, getRedirectResult,
+      signInWithEmailAndPassword,
+      createUserWithEmailAndPassword, signOut, updateProfile,
+      collection, doc, addDoc, setDoc, getDoc, getDocs,
+      query, where, orderBy, serverTimestamp, onSnapshot, updateDoc };
+
+    // Auth state listener → update global currentUser
+    onAuthStateChanged(auth, user => {
+      window.currentUser = user || null;
+      if(typeof updateAuthUI === 'function') updateAuthUI();
+    });
+  </script>
+  <!-- Stripe.js -->
+  <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+<nav class="nm-nav"><div class="nm-nav-inner">
+  <a class="nm-nav-logo" onclick="go('home');return false" href="#"><img src="https://images.squarespace-cdn.com/content/v1/684ea8ddef65eb28184b3345/ee3f9cab-bd88-4937-a746-62bb61db340c/Nomadly+Brand+Logo+%283%29.png?format=500w" alt="Nomadly"/></a>
+  <button class="nm-hamburger" onclick="document.querySelector('.nm-nav-links').classList.toggle('show')">&#9776;</button>
+  <div class="nm-nav-links">
+    <button class="nm-nav-btn" onclick="go('marketplace');closeNav()">Marketplace</button>
+    
+    <a href="partner.html" class="nm-nav-btn">Partner Login</a>
+    <div id="nav-auth-area" class="nm-nav-user">
+      <!-- Filled by updateAuthUI() -->
+      <button class="nm-btn-gold" onclick="openAuth()">Get Started</button>
+    </div>
+  </div>
+</div></nav>
+<div id="page-home" class="nm-page active"></div>
+<div id="page-marketplace" class="nm-page"></div>
+<div id="page-detail" class="nm-page"></div>
+<div id="page-estays" class="nm-page"></div>
+<div id="page-estaydetail" class="nm-page"></div>
+<div id="nm-toast" class="nm-toast"></div>
+<script>
+const FU="https://formsubmit.co/ajax/info@n0madly.com";
+const SVG={
+  accommodation:'<svg viewBox="0 0 24 24"><path d="M3 21V10l9-7 9 7v11H3zm2-2h14v-8.5L12 5.25 5 10.5V19zm2-2h4v-4H7v4zm6 0h4v-4h-4v4z"/></svg>',
+  wellness:'<svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>',
+  photography:'<svg viewBox="0 0 24 24"><path d="M12 12m-3.2 0a3.2 3.2 0 1 0 6.4 0 3.2 3.2 0 1 0-6.4 0M9 2l-1.83 2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2h-3.17L15 2H9z"/></svg>',
+  tours:'<svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>',
+  weddings:'<svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>',
+  venues:'<svg viewBox="0 0 24 24"><path d="M12 7V3H2v18h20V7H12zM6 19H4v-2h2v2zm0-4H4v-2h2v2zm0-4H4V9h2v2zm0-4H4V5h2v2zm4 12H8v-2h2v2zm0-4H8v-2h2v2zm0-4H8V9h2v2zm0-4H8V5h2v2zm10 12h-8v-2h2v-2h-2v-2h2v-2h-2V9h8v10zm-2-8h-2v2h2v-2zm0 4h-2v2h2v-2z"/></svg>',
+  coworking:'<svg viewBox="0 0 24 24"><path d="M20 18c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>',
+  student:'<svg viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>',
+  relocation:'<svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>',
+  business:'<svg viewBox="0 0 24 24"><path d="M20 7h-4V5l-2-2h-4L8 5v2H4c-1.1 0-2 .9-2 2v5c0 .75.4 1.38 1 1.73V19c0 1.11.89 2 2 2h14c1.11 0 2-.89 2-2v-3.28c.59-.35 1-.99 1-1.72V9c0-1.1-.9-2-2-2zm-6 0h-4V5h4v2z"/></svg>',
+  florist:'<svg viewBox="0 0 24 24"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9zM5.6 10.25c0 1.38 1.12 2.5 2.5 2.5.53 0 1.01-.16 1.42-.44l-.02.19c0 1.38 1.12 2.5 2.5 2.5s2.5-1.12 2.5-2.5l-.02-.19c.4.28.89.44 1.42.44 1.38 0 2.5-1.12 2.5-2.5 0-1-.59-1.85-1.43-2.25.84-.4 1.43-1.25 1.43-2.25 0-1.38-1.12-2.5-2.5-2.5-.53 0-1.01.16-1.42.44l.02-.19C14.5 4.12 13.38 3 12 3S9.5 4.12 9.5 5.5l.02.19c-.4-.28-.89-.44-1.42-.44-1.38 0-2.5 1.12-2.5 2.5 0 1 .59 1.85 1.43 2.25-.84.4-1.43 1.25-1.43 2.25zM12 5.5c1.38 0 2.5 1.12 2.5 2.5s-1.12 2.5-2.5 2.5S9.5 9.38 9.5 8s1.12-2.5 2.5-2.5zM3 13c0 4.97 4.03 9 9 9 0-4.97-4.03-9-9-9z"/></svg>',
+  transport:'<svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>',
+  dining:'<svg viewBox="0 0 24 24"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/></svg>',
+  home:'<svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>'
+};
+const SVC_CARDS=[
+  {k:"Accommodation",svg:SVG.accommodation,t:"Stays",d:"Hotels, B&Bs, Villas"},
+  {k:"Wellness",svg:SVG.wellness,t:"Wellness",d:"Spa, Yoga, Retreats"},
+  {k:"Photographer",svg:SVG.photography,t:"Photography",d:"Travel & Event Shoots"},
+  {k:"Tours & Experiences",svg:SVG.tours,t:"Experiences",d:"Tours & Adventures"},
+  {k:"Wedding, Elopements & Proposals",svg:SVG.weddings,t:"Weddings",d:"Elopements & Proposals"},
+  {k:"Event Venues",svg:SVG.venues,t:"Venues",d:"Events & Functions"},
+  {k:"Co-Working Spaces",svg:SVG.coworking,t:"Co-Working",d:"Remote Work Spaces"},
+  {k:"Student Services",svg:SVG.student,t:"Student",d:"Malta Support Services"},
+  {k:"Relocation",svg:SVG.relocation,t:"Relocation",d:"Move Abroad Smoothly"},
+  {k:"Business",svg:SVG.business,t:"Business",d:"Professional Services"},
+  {k:"Florist",svg:SVG.florist,t:"Florals",d:"Bouquets & Styling"},
+  {k:"Transport",svg:SVG.transport,t:"Transport",d:"Rentals & Transfers"},
+  {k:"Food & Beverage",svg:SVG.dining,t:"Dining",d:"Restaurants & Wine"},
+  {k:"Home Services",svg:SVG.home,t:"Home",d:"Maintenance & Services"}
+];
+const MAIN_CATS=[
+  {key:"travel",label:"&#9992;&#65039; Travel",cats:["Accommodation","Tours & Experiences","Photographer","Transport","Food & Beverage"]},
+  {key:"lifestyle",label:"&#127807; Lifestyle",cats:["Wellness","Event Venues","Florist","Co-Working Spaces","Wedding, Elopements & Proposals"]},
+  {key:"relocation",label:"&#127968; Relocation",cats:["Relocation","Business","Student Services","Home Services"]}
+];
+const TSTYLES=[
+  {key:"slow",label:"&#128034; Slow",desc:"Immersive, take-your-time"},
+  {key:"wise",label:"&#129504; Wise",desc:"Smart & budget-conscious"},
+  {key:"intimate",label:"&#128149; Intimate",desc:"Private, romantic & curated"}
+];
+const CATS=[
+  {key:"Accommodation",icon:"&#127968;",label:"Accommodation",hasCal:true,subs:["Hotel","Hostel","B&B","Boutique Hotel","Villa","Apartment","Resort"]},
+  {key:"Wellness",icon:"&#129336;",label:"Wellness & Spa",hasCal:true,subs:["Massage","Yoga","Spa","Retreat","Meditation"]},
+  {key:"Tours & Experiences",icon:"&#128506;&#65039;",label:"Tours & Experiences",hasCal:true,subs:["Walking Tour","Food Tour","Wine Tour","Adventure","Cultural","Boat Tour"]},
+  {key:"Photographer",icon:"&#128247;",label:"Photography",hasCal:true,subs:["Portrait","Couples","Wedding","Event","Travel"]},
+  {key:"Event Venues",icon:"&#127963;&#65039;",label:"Event Venues",hasCal:true,subs:["Wedding Venue","Conference","Party","Outdoor"]},
+  {key:"Transport",icon:"&#128665;",label:"Transport",hasCal:true,subs:["Car Rental","Airport Transfer","Bike Rental","Chauffeur"]},
+  {key:"Florist",icon:"&#127800;",label:"Florists",subs:["Wedding Florals","Bouquets","Event Styling"]},
+  {key:"Food & Beverage",icon:"&#127860;",label:"Food & Drink",subs:["Restaurant","Cafe","Fine Dining","Street Food","Wine Bar"]},
+  {key:"Co-Working Spaces",icon:"&#128187;",label:"Co-Working Spaces",subs:["Hot Desk","Private Office","Meeting Room"]},
+  {key:"Wedding, Elopements & Proposals",icon:"&#128141;",label:"Weddings & Proposals",hasCal:true,subs:["Wedding Planner","Elopement","Proposal Setup"]},
+  {key:"Relocation",icon:"&#127968;",label:"Relocation Services",subs:["Full Package","Consultation","Property Search"]},
+  {key:"Business",icon:"&#128188;",label:"Business Services",subs:["Legal","Accounting","Translation"]},
+  {key:"Student Services",icon:"&#127891;",label:"Student Services",subs:["Tutoring","Accommodation","Visa Support"]},
+  {key:"Home Services",icon:"&#128295;",label:"Home Services",subs:["Cleaning","Maintenance","Moving"]}
+];
+const CITIES_LIST=["Malta","Rome","Paris","Barcelona","Santorini","Lisbon","Berlin","London","Amsterdam","Prague","Vienna","Budapest","Dublin","Athens","Milan","Zurich","Edinburgh","Copenhagen","Stockholm","Porto","Florence","Venice","Tuscany","Dubai","Tokyo"];
+const BUDGETS=["All Budgets","Budget","Mid-range","Premium","Luxury"];
+const PRB={Accommodation:"per night",Wellness:"per session",Photographer:"per hour","Event Venues":"per event",Florist:"starting from","Tours & Experiences":"per person",Transport:"per day","Food & Beverage":"per person","Co-Working Spaces":"per day","Wedding, Elopements & Proposals":"per package",Relocation:"per package",Business:"per service","Student Services":"per service","Home Services":"per service"};
+const BCL={Budget:"nm-badge-budget","Mid-range":"nm-badge-midrange",Premium:"nm-badge-premium",Luxury:"nm-badge-luxury"};
+
+// ── EXTENDED STAYS DATA ──
+const ESTAY_TYPES=["All Types","Private Room","Entire Apartment","Studio","Shared House","Guesthouse Room"];
+const ESTAY_AREAS=["All Areas","Valletta","Sliema","St Julian's","Gzira","Msida","Swieqa","Mellieha","Mdina","Gozo"];
+const ESTAY_FOR=["All","Students","Digital Nomads","Both"];
+
+let ESTAYS=[
+  {id:1001,name:"Sunny Studio — Sliema Seafront",type:"Studio",area:"Sliema",city:"Malta",pw:280,pm:850,minStay:"1 week",maxStay:"11 months",features:["WiFi 200Mbps","AC","Washing Machine","Sea View","Fully Equipped Kitchen"],img:"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&h=600&fit=crop",desc:"Light-filled studio steps from the Sliema promenade. Perfect for nomads and students wanting Malta's coastal lifestyle. Available for extended stays from 1 week.",forWho:"both",rating:4.8,owner:"Maria C.",verified:true,avail:"2026-03-01"},
+  {id:1002,name:"Charming Room in Valletta Townhouse",type:"Private Room",area:"Valletta",city:"Malta",pw:175,pm:550,minStay:"2 weeks",maxStay:"11 months",features:["WiFi","AC","Shared Kitchen","City Centre","Bills Included"],img:"https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&h=600&fit=crop",desc:"Beautifully furnished private room in a traditional Maltese townhouse in Valletta. Shared with 2 like-minded professionals. All bills included.",forWho:"both",rating:4.9,owner:"Joseph M.",verified:true,avail:"2026-02-25"},
+  {id:1003,name:"Modern 1-Bed Apartment — St Julian's",type:"Entire Apartment",area:"St Julian's",city:"Malta",pw:420,pm:1200,minStay:"1 week",maxStay:"6 months",features:["WiFi 500Mbps","AC","Pool Access","Gym","Parking","Balcony"],img:"https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=800&h=600&fit=crop",desc:"Sleek modern apartment in the heart of St Julian's. 5 min walk to co-working spaces, restaurants and the sea.",forWho:"Digital Nomads",rating:4.7,owner:"Claire B.",verified:true,avail:"2026-03-10"},
+  {id:1004,name:"Student Room near University of Malta",type:"Private Room",area:"Msida",city:"Malta",pw:150,pm:480,minStay:"1 month",maxStay:"11 months",features:["WiFi","AC","Study Desk","Shared Kitchen","5min to Campus","Bills Included"],img:"https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop",desc:"Purpose-prepared student room just 5 minutes from the University of Malta campus. Quiet, clean and fully furnished — all bills and WiFi included.",forWho:"Students",rating:4.6,owner:"Anna P.",verified:true,avail:"2026-02-20"},
+  {id:1005,name:"Nomad Co-Living House — Gzira",type:"Shared House",area:"Gzira",city:"Malta",pw:195,pm:620,minStay:"1 week",maxStay:"11 months",features:["WiFi 1Gbps","AC","Rooftop","Shared Office Nook","Bills Included","Co-Living Vibe"],img:"https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop",desc:"Purpose-built co-living for digital nomads. Gigabit WiFi, a shared office nook and a rooftop terrace make this the ultimate nomad base in Malta.",forWho:"Digital Nomads",rating:5.0,owner:"Tom & Lisa R.",verified:true,avail:"2026-03-01"},
+  {id:1006,name:"Rustic Guesthouse Room — Gozo",type:"Guesthouse Room",area:"Gozo",city:"Malta",pw:220,pm:700,minStay:"1 week",maxStay:"6 months",features:["WiFi","AC","Breakfast Option","Garden","Quiet Area","Parking"],img:"https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800&h=600&fit=crop",desc:"Escape the city in this beautiful traditional Gozitan guesthouse room. Perfect for slow-travel nomads and creatives seeking inspiration.",forWho:"both",rating:4.8,owner:"Carmela V.",verified:true,avail:"2026-03-15"}
+];
+
+let PARTNERS=[
+  {id:200,name:"Bliss Wellness Services",cat:"Wellness",subcat:"Spa",travelStyle:["slow","intimate"],city:"Malta",budget:"Premium",price:120,rating:4.9,features:["Massage","Yoga Classes","Meditation"],img:"https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&h=600&fit=crop",desc:"Holistic wellness center with Mediterranean sea views.",services:[{n:"60min Massage",p:80,a:true,img:"https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?w=400&h=300&fit=crop",desc:"Deep tissue or Swedish massage."},{n:"90min Massage",p:120,a:true,img:"https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=400&h=300&fit=crop",desc:"Extended session with hot stones."},{n:"Yoga Session",p:25,a:true,img:"https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=300&fit=crop",desc:"Morning flow overlooking the sea."},{n:"Full Day Retreat",p:200,a:true,img:"https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400&h=300&fit=crop",desc:"Complete wellness day."}],blocked:["2026-02-16"]},
+  {id:1,name:"Colosseum B&B",cat:"Accommodation",subcat:"B&B",travelStyle:["wise"],city:"Rome",budget:"Budget",price:40,rating:4.8,features:["WiFi","Central Location","Breakfast"],img:"https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&h=600&fit=crop",desc:"Charming B&B steps from the Colosseum.",services:[{n:"Standard Room",p:40,a:true,img:"",desc:"Cozy room with Italian breakfast."},{n:"Deluxe Room",p:65,a:true,img:"",desc:"Larger room with rooftop access."}],blocked:[]},
+  {id:33,name:"Nomadlens Photography",cat:"Photographer",subcat:"Travel",travelStyle:["wise","slow"],city:"Malta",budget:"Budget",price:65,rating:4.9,features:["Private Session","Digital Files"],img:"https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&h=600&fit=crop",desc:"Candid travel photography in Malta.",services:[{n:"30min Session",p:65,a:true,img:"",desc:"Quick portrait or couples shoot."},{n:"1hr Session",p:120,a:true,img:"",desc:"Extended session, multiple locations."}],blocked:[]},
+  {id:34,name:"ReneRubio Photography",cat:"Photographer",subcat:"Portrait",travelStyle:["intimate"],city:"Malta",budget:"Premium",price:120,rating:5.0,features:["Private Session","Professional Editing","Premium Album"],img:"https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=800&h=600&fit=crop",desc:"Award-winning editorial photographer in Malta.",services:[{n:"Portrait Session",p:120,a:true,img:"",desc:"Professional portraits."},{n:"Full Day",p:500,a:true,img:"",desc:"Comprehensive coverage."}],blocked:[]},
+  {id:11,name:"Wanderlust Photography",cat:"Photographer",subcat:"Couples",travelStyle:["intimate"],city:"Santorini",budget:"Premium",price:400,rating:4.9,features:["Private Session","Photo Editing"],img:"https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=800&h=600&fit=crop",desc:"Golden-hour Santorini sessions.",services:[{n:"Sunset Session",p:400,a:true,img:"",desc:"Blue dome backdrop at golden hour."}],blocked:[]},
+  {id:300,name:"Grand Palazzo Events",cat:"Event Venues",subcat:"Wedding Venue",travelStyle:["intimate"],city:"Rome",budget:"Luxury",price:5000,rating:5.0,features:["Wedding Venue","Catering"],img:"https://images.unsplash.com/photo-1519167758481-83f29da8c2fe?w=800&h=600&fit=crop",desc:"16th-century palazzo in Rome.",services:[{n:"Full Day",p:5000,a:true,img:"",desc:"Exclusive palazzo and gardens."}],blocked:["2026-06-15"]},
+  {id:301,name:"Beachfront Villa Events",cat:"Event Venues",subcat:"Outdoor",travelStyle:["intimate","slow"],city:"Malta",budget:"Premium",price:3500,rating:4.9,features:["Beach Access","Outdoor Space"],img:"https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&h=600&fit=crop",desc:"Cliffside villa in Malta for events.",services:[{n:"Full Day",p:3500,a:true,img:"",desc:""}],blocked:[]},
+  {id:21,name:"City Walking Tours",cat:"Tours & Experiences",subcat:"Walking Tour",travelStyle:["wise","slow"],city:"Barcelona",budget:"Budget",price:25,rating:4.3,features:["Walking Tour","Local Guide"],img:"https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=800&h=600&fit=crop",desc:"Barcelona's hidden gems.",services:[{n:"Gothic Tour",p:25,a:true,img:"",desc:""},{n:"Tapas Tour",p:45,a:true,img:"",desc:""}],blocked:[]},
+  {id:501,name:"Wine Tasting Tour",cat:"Tours & Experiences",subcat:"Wine Tour",travelStyle:["slow","intimate"],city:"Tuscany",budget:"Premium",price:120,rating:4.9,features:["Vineyard Visit","Wine Tasting"],img:"https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=600&fit=crop",desc:"Private Chianti tour.",services:[{n:"Half Day",p:120,a:true,img:"",desc:""}],blocked:[]},
+  {id:6,name:"Premium Car Rentals",cat:"Transport",subcat:"Car Rental",travelStyle:["wise"],city:"Dubai",budget:"Luxury",price:150,rating:4.5,features:["Luxury Vehicles","Airport Pickup"],img:"https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop",desc:"Premium fleet in Dubai.",services:[{n:"SUV",p:150,a:true,img:"",desc:""}],blocked:[]},
+  {id:16,name:"La Cucina Italiana",cat:"Food & Beverage",subcat:"Restaurant",travelStyle:["slow"],city:"Rome",budget:"Mid-range",price:45,rating:4.7,features:["Italian Cuisine","Wine Pairing"],img:"https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&h=600&fit=crop",desc:"Family-run trattoria in Rome.",services:[{n:"Dinner for 2",p:90,a:true,img:"",desc:""}],blocked:[]},
+  {id:18,name:"Michelin Star Experience",cat:"Food & Beverage",subcat:"Fine Dining",travelStyle:["intimate"],city:"Paris",budget:"Luxury",price:200,rating:4.9,features:["French Cuisine","Fine Dining"],img:"https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",desc:"Two Michelin stars in Paris.",services:[{n:"Tasting Menu",p:200,a:true,img:"",desc:""}],blocked:[]}
+];
+let REVIEWS=[
+  {id:1,author:"Sarah J.",rating:5,text:"Absolutely incredible. The massage was heavenly and the sea view made it special.",date:"2026-01-28",service:"60min Massage",partnerId:200,verified:true,status:"approved"},
+  {id:2,author:"Marco R.",rating:5,text:"Perfect wellness retreat. Staff went above and beyond.",date:"2026-01-15",service:"Full Day Retreat",partnerId:200,verified:true,status:"approved"},
+  {id:3,author:"Anna K.",rating:4,text:"Great yoga session. Patient instructor and beautiful setting.",date:"2026-01-10",service:"Yoga Session",partnerId:200,verified:true,status:"approved"}
+];
+
+const DEST_CITIES=[
+  {c:"Malta",img:"https://images.unsplash.com/photo-1555990538-1e7a7210e6c1?w=400&h=300&fit=crop",active:true},
+  {c:"Rome",img:"https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=400&h=300&fit=crop"},
+  {c:"Barcelona",img:"https://images.unsplash.com/photo-1583422409516-2895a77efded?w=400&h=300&fit=crop"},
+  {c:"Paris",img:"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400&h=300&fit=crop"},
+  {c:"Santorini",img:"https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=400&h=300&fit=crop"},
+  {c:"Lisbon",img:"https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=400&h=300&fit=crop"},
+  {c:"Amsterdam",img:"https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=400&h=300&fit=crop"},
+  {c:"Berlin",img:"https://images.unsplash.com/photo-1560969184-10fe8719e047?w=400&h=300&fit=crop"},
+  {c:"London",img:"https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400&h=300&fit=crop"},
+  {c:"Prague",img:"https://images.unsplash.com/photo-1541849546-216549ae216d?w=400&h=300&fit=crop"},
+  {c:"Vienna",img:"https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=400&h=300&fit=crop"},
+  {c:"Budapest",img:"https://images.unsplash.com/photo-1549877452-9c387954fbc2?w=400&h=300&fit=crop"},
+  {c:"Dublin",img:"https://images.unsplash.com/photo-1549918864-48ac978761a4?w=400&h=300&fit=crop"},
+  {c:"Athens",img:"https://images.unsplash.com/photo-1555993539-1732b0258235?w=400&h=300&fit=crop"},
+  {c:"Milan",img:"https://images.unsplash.com/photo-1520175480921-4edfa2983e0f?w=400&h=300&fit=crop"},
+  {c:"Edinburgh",img:"https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=400&h=300&fit=crop"},
+  {c:"Copenhagen",img:"https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=400&h=300&fit=crop"},
+  {c:"Stockholm",img:"https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=400&h=300&fit=crop"},
+  {c:"Porto",img:"https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=400&h=300&fit=crop"},
+  {c:"Zurich",img:"https://images.unsplash.com/photo-1515488764276-beab7607c1e6?w=400&h=300&fit=crop"}
+];
+
+let cur={page:"home",partner:null,estay:null};
+let F={city:"",budget:"",category:"",feature:"",date:"",mainCat:"",travelStyle:"",subcat:"",sortBy:""};
+let EF={type:"",area:"",forWho:"",maxPrice:"",sortBy:""};
+let reviewRating=0;
+
+function $(id){return document.getElementById(id)}
+function fmtDate(d){return new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+function toast(m,t){let e=$("nm-toast");e.className="nm-toast "+t+" show";e.textContent=m;setTimeout(()=>e.classList.remove("show"),3500)}
+function nc(p){let n=Math.floor(p);return n?'<span style="display:inline-flex;align-items:center;gap:3px;background:var(--coin-light);color:var(--coin);padding:3px 8px;border-radius:10px;font-size:.72rem;font-weight:700;border:1px solid #f0d56e"><span style="width:14px;height:14px;border-radius:50%;background:var(--coin);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:800">N</span>Earn '+n+' NC</span>':""}
+function closeNav(){document.querySelector('.nm-nav-links').classList.remove('show')}
+
+function go(page,data){
+  cur.page=page;
+  if(page==='detail'&&data)cur.partner=data;
+  if(page==='estaydetail'&&data)cur.estay=data;
+  document.querySelectorAll('.nm-page').forEach(x=>x.classList.remove('active'));
+  $("page-"+page).classList.add('active');
+  render();window.scrollTo(0,0);
+}
+function render(){
+  if(cur.page==='home')renderHome();
+  else if(cur.page==='marketplace')renderMP();
+  else if(cur.page==='detail')renderDetail();
+  else if(cur.page==='estays')renderEstays();
+  else if(cur.page==='estaydetail')renderEstayDetail();
+}
+
+// ── HOME ──
+function renderHome(){
+  $("page-home").innerHTML=`
+<section class="nm-hero"><div class="nm-hero-glow"></div><div class="nm-hero-content">
+<p class="nm-hero-tag">Live Where You Travel</p>
+<h1>Your Curated Concierge<br/>Across Europe</h1>
+<p class="sub">Curated services from trusted local partners — accommodation, tours, photography, food, and more. Unlocking Malta as first base.</p>
+<div class="nm-hero-btns">
+  <a class="nm-btn-hero-gold" href="#" onclick="go('marketplace');return false">Browse Marketplace</a>
+  <a class="nm-btn-hero-glass" href="partner.html#signup">Become a Partner</a>
+</div></div>
+<svg class="nm-hero-wave" viewBox="0 0 1440 100" fill="none"><path d="M0 40C360 100 720 0 1080 60C1260 90 1380 50 1440 40V100H0Z" fill="#faf8f5"/></svg>
+</section>
+
+<section class="nm-stats"><div class="nm-stats-grid">
+  ${[{n:PARTNERS.length+"+",l:"Trusted Partners"},{n:"50+",l:"European Cities"},{n:"4.8 &#9733;",l:"Average Rating"},{n:"750+",l:"Happy Travelers"}].map(s=>`<div class="nm-stat-card"><div class="nm-stat-num">${s.n}</div><div class="nm-stat-label">${s.l}</div></div>`).join("")}
+</div></section>
+
+<section class="nm-features">
+  <div class="nm-feat"><div class="nm-feat-icon"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="20" r="6" stroke="#c5a572" stroke-width="2.5" fill="none"/><path d="M24 2C14.06 2 6 9.72 6 19.2 6 32.4 24 46 24 46s18-13.6 18-26.8C42 9.72 33.94 2 24 2z" stroke="#5a6f4f" stroke-width="2.5" fill="none"/></svg></div><h3>Curated Local Services</h3><p>Every partner is vetted. Browse accommodation, transport, photography, food &amp; drink, tours, and wellness from trusted locals across Europe.</p></div>
+  <div class="nm-feat"><div class="nm-feat-icon"><svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="#c5a572" stroke-width="2.5" fill="none"/><path d="M24 14v10l7 4" stroke="#c5a572" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="24" r="3" fill="#5a6f4f"/></svg></div><h3>NomadCoins Rewards</h3><p>Earn coins on every booking. Redeem for discounts, unlock exclusive experiences, and build your nomad travel passport.</p></div>
+  <div class="nm-feat"><div class="nm-feat-icon"><svg viewBox="0 0 48 48" fill="none"><circle cx="18" cy="16" r="6" stroke="#5a6f4f" stroke-width="2.5" fill="none"/><circle cx="34" cy="18" r="5" stroke="#c5a572" stroke-width="2" fill="none"/><path d="M6 38c0-6.63 5.37-12 12-12 3.17 0 6.05 1.23 8.2 3.24" stroke="#5a6f4f" stroke-width="2.5" stroke-linecap="round" fill="none"/><path d="M26 40c0-4.97 3.58-9 8-9s8 4.03 8 9" stroke="#c5a572" stroke-width="2" stroke-linecap="round" fill="none"/></svg></div><h3>Local Expertise</h3><p>Connect directly with passionate locals who know their cities. Real people, real recommendations — built on trust.</p></div>
+</section>
+
+<section class="nm-section"><div class="nm-section-head"><p class="nm-section-tag">Your Travel Concierge</p><h2 class="nm-section-title">Every Service You Need</h2></div>
+<div class="nm-services-grid">${SVC_CARDS.map(s=>`<div class="nm-service-card" onclick="F.category='${s.k}';go('marketplace')"><div class="svc-icon">${s.svg}</div><h3>${s.t}</h3><p>${s.d}</p></div>`).join("")}</div>
+</section>
+
+<section class="nm-cities"><h2>Explore Our Destinations</h2><p>Malta is live now — more European cities launching soon</p>
+<div class="nm-city-grid">${DEST_CITIES.map(d=>d.active?
+  `<a class="nm-city active" href="#" onclick="F.city='Malta';go('marketplace');return false"><img src="${d.img}" alt="${d.c}" loading="lazy"/><div class="nm-city-overlay"><span class="nm-city-name">${d.c}</span><span class="nm-city-tag">LIVE NOW</span></div></a>`:
+  `<div class="nm-city locked"><img src="${d.img}" alt="${d.c}" loading="lazy"/><div class="nm-city-overlay"><span class="nm-city-name">${d.c}</span><span class="nm-city-tag">COMING SOON</span></div></div>`
+).join("")}</div></section>
+
+<section class="nm-cta"><h2>Ready to Start?</h2><p>Whether you're a traveler or a local service provider, Nomadly has a place for you.</p>
+<div class="nm-cta-grid">
+  <a class="nm-cta-card" href="citizen.html#signup"><svg viewBox="0 0 48 48" fill="none"><path d="M8 34l16-20 16 20" stroke="#c5a572" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="36" cy="12" r="4" stroke="#c5a572" stroke-width="2" fill="none"/><path d="M4 40h40" stroke="#5a6f4f" stroke-width="2" stroke-linecap="round"/></svg><h3>I'm a Traveler</h3><p>Create a free Nomadly Citizen account and start booking curated experiences in Malta and across Europe.</p></a>
+  <a class="nm-cta-card" href="partner.html#signup"><svg viewBox="0 0 48 48" fill="none"><rect x="6" y="14" width="36" height="24" rx="4" stroke="#5a6f4f" stroke-width="2.5" fill="none"/><path d="M6 22h36M16 10v4M32 10v4" stroke="#c5a572" stroke-width="2" stroke-linecap="round"/></svg><h3>I'm a Service Provider</h3><p>Join our travel marketplace and reach nomads, expats, and travelers exploring Malta and Europe.</p></a>
+</div></section>
+
+<section class="nm-eco"><div class="nm-eco-inner">
+<h2>The Ecosystem for Living Where You Travel</h2>
+<p class="sub">Nomadly is more than a travel marketplace — it's the complete ecosystem for digital nomads, expats, and modern travelers who want to live like locals in Malta and across Europe.</p>
+<div class="nm-eco-grid">
+  <div class="nm-eco-card"><svg viewBox="0 0 36 36" fill="none"><path d="M18 3L3 12v14l15 7 15-7V12L18 3z" stroke="#c5a572" stroke-width="2" fill="none"/></svg><h4>Curated Travel Marketplace</h4><p>Every service is hand-picked. From Malta accommodation and airport transfers to guided tours and photography — we vet every partner.</p></div>
+  <div class="nm-eco-card"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="14" stroke="#c5a572" stroke-width="2" fill="none"/><path d="M12 18l4 4 8-8" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h4>Trusted Local Partners</h4><p>We work with verified local businesses across Malta — photographers, tour operators, wellness centres, restaurants and accommodation providers.</p></div>
+  <div class="nm-eco-card"><svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="12" stroke="#c5a572" stroke-width="2" fill="none"/><circle cx="18" cy="18" r="2" fill="#c5a572"/></svg><h4>NomadCoins Rewards</h4><p>Every booking earns NomadCoins. Redeem for discounts, unlock exclusive experiences, and build your Nomadly passport.</p></div>
+  <div class="nm-eco-card"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="6" width="28" height="20" rx="3" stroke="#c5a572" stroke-width="2" fill="none"/><path d="M4 14h28" stroke="rgba(255,255,255,.4)" stroke-width="1.5"/></svg><h4>Concierge-Level Service</h4><p>From trip planning to on-ground support, Nomadly provides concierge-level care for nomads and expats settling into Malta.</p></div>
+  <div class="nm-eco-card"><svg viewBox="0 0 36 36" fill="none"><path d="M18 3l4 8h9l-7 5 3 9-9-6-9 6 3-9-7-5h9l4-8z" stroke="#c5a572" stroke-width="2" fill="none"/></svg><h4>Malta First, Europe Next</h4><p>Malta is our launchpad — the Mediterranean hub that blends nomad culture, expat community, and European lifestyle.</p></div>
+  <div class="nm-eco-card"><svg viewBox="0 0 36 36" fill="none"><circle cx="12" cy="12" r="5" stroke="#c5a572" stroke-width="2" fill="none"/><circle cx="26" cy="14" r="4" stroke="rgba(255,255,255,.6)" stroke-width="1.5" fill="none"/></svg><h4>Community-Driven</h4><p>Nomadly is built by travelers, for travelers. Join a growing community of digital nomads and expats who believe travel should feel like home.</p></div>
+</div>
+<div class="nm-eco-bottom"><p>Whether you're relocating to Malta, planning a European adventure, or searching for a nomad marketplace that truly understands modern travel — Nomadly is built for the way you live.</p>
+<button class="nm-eco-btn" onclick="go('marketplace')">Explore the Marketplace &#8594;</button></div>
+</div></section>`;
+}
+
+// ── MARKETPLACE ──
+function getFiltered(){
+  return PARTNERS.filter(p=>{
+    if(F.city&&!p.city.toLowerCase().includes(F.city.toLowerCase()))return false;
+    if(F.budget&&F.budget!=="All Budgets"&&p.budget!==F.budget)return false;
+    if(F.category&&p.cat!==F.category)return false;
+    if(F.mainCat){const mc=MAIN_CATS.find(m=>m.key===F.mainCat);if(mc&&!mc.cats.includes(p.cat))return false}
+    if(F.travelStyle&&!(p.travelStyle||[]).includes(F.travelStyle))return false;
+    if(F.subcat&&(p.subcat||"")!==F.subcat)return false;
+    if(F.feature&&!p.features.includes(F.feature))return false;
+    if(F.date&&p.blocked&&p.blocked.includes(F.date))return false;
+    return true;
+  }).sort((a,b)=>{
+    if(F.sortBy==="rating")return b.rating-a.rating;
+    if(F.sortBy==="price_low")return a.price-b.price;
+    if(F.sortBy==="price_high")return b.price-a.price;
+    return 0;
+  });
+}
+
+function renderMP(){
+  const calCats=CATS.filter(c=>c.hasCal).map(c=>c.key);
+  const showDate=calCats.includes(F.category);
+  const allF=[...new Set(PARTNERS.flatMap(p=>p.features))].sort();
+  const fp=getFiltered();
+  const grp={};fp.forEach(p=>{if(!grp[p.cat])grp[p.cat]=[];grp[p.cat].push(p)});
+  let subs=[];
+  if(F.category){const co=CATS.find(c=>c.key===F.category);subs=co&&co.subs?co.subs:[];}
+  else if(F.mainCat){const mc=MAIN_CATS.find(m=>m.key===F.mainCat);if(mc)subs=[...new Set(mc.cats.flatMap(ck=>{const c=CATS.find(x=>x.key===ck);return c&&c.subs?c.subs:[];}))]}
+  const hasF=Object.values(F).some(v=>v);
+
+  // Extended Stay Banner: show when Accommodation is selected OR no category filter
+  const showBanner=F.category==="Accommodation";
+  const banner=showBanner?`
+  <div class="nm-esb" onclick="go('estays')">
+    <div class="nm-esb-left">
+      <div class="nm-esb-icon">&#127968;</div>
+      <div class="nm-esb-text">
+        <h3>Need to stay longer than a week?</h3>
+        <p>Browse our Extended Stays collection — private rooms, studios &amp; apartments from local owners in Malta. Weekly &amp; monthly pricing with no hotel markups.</p>
+        <div class="nm-esb-tags">
+          <span class="nm-esb-tag">&#128197; 1 week – 11 months</span>
+          <span class="nm-esb-tag">&#127891; Student-friendly</span>
+          <span class="nm-esb-tag">&#128187; Nomad-ready</span>
+          <span class="nm-esb-tag">&#128176; Weekly &amp; monthly rates</span>
+          <span class="nm-esb-tag">&#128273; Private owners</span>
+        </div>
+      </div>
+    </div>
+    <button class="nm-esb-btn" onclick="event.stopPropagation();go('estays')">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.5" style="width:18px;height:18px"><path d="M4 10h12M10 4l6 6-6 6"/></svg>
+      Explore Extended Stays
+    </button>
+  </div>`:''
+
+  let cards="";
+  if(!fp.length)cards='<div class="nm-empty"><div class="icon">&#128269;</div><h3>No Partners Found</h3><p>Try adjusting your filters.</p></div>';
+  else Object.entries(grp).forEach(([cat,items])=>{
+    const ci=CATS.find(c=>c.key===cat)||{icon:"&#128230;",label:cat};
+    cards+=`<section class="nm-cat-section">
+      <div class="nm-cat-header">
+        <div class="nm-cat-icon">${ci.icon}</div>
+        <div><h2>${ci.label}</h2><span>${items.length} verified partner${items.length>1?"s":""}</span></div>
+      </div>
+      <div class="nm-cards-grid">
+        ${items.map(p=>{
+                    return `<article class="nm-pcard" onclick="go('detail',PARTNERS.find(x=>x.id===${p.id}))">
+            <div class="nm-pcard-img">
+              <img src="${p.img}" alt="${p.name}" loading="lazy"/>
+              <div class="nm-pcard-rating">&#11088; ${p.rating}</div>
+              ${p.subcat?`<div style="position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);padding:3px 10px;border-radius:8px;font-size:.7rem;font-weight:700;color:var(--sage)">${p.subcat}</div>`:""}
+            </div>
+            <div class="nm-pcard-body">
+              <h3>${p.name}</h3>
+              <p class="nm-pcard-city">&#128205; ${p.city}</p>
+              <div class="nm-pcard-price">&#8364;${p.price} <span>${PRB[p.cat]||""}</span></div>
+              ${nc(p.price)}
+              <span class="nm-badge ${BCL[p.budget]||""}">${p.budget}</span>
+              
+              <div class="nm-pcard-features">${p.features.slice(0,3).map(f=>`<span class="nm-feat-tag">${f}</span>`).join("")}</div>
+              <div class="nm-pcard-cta">VIEW DETAILS &#8594;</div>
+            </div>
+          </article>`;
+        }).join("")}
+      </div>
+    </section>`;
+  });
+
+  const catOptions=(F.mainCat?CATS.filter(c=>{const mc=MAIN_CATS.find(m=>m.key===F.mainCat);return mc&&mc.cats.includes(c.key);}):CATS).map(c=>`<option value="${c.key}"${F.category===c.key?" selected":""}>${c.icon} ${c.key}</option>`).join("");
+
+  const clearBtn=hasF?'<button class="nm-btn-clear" onclick="clearF()">&#10005; Clear All</button>':""; 
+  $("page-marketplace").innerHTML=`<div class="nm-marketplace">
+<header style="text-align:center;margin-bottom:40px">
+  <p style="color:var(--gold);font-size:.8rem;font-weight:700;letter-spacing:5px;text-transform:uppercase;margin-bottom:8px">NOMAD MARKETPLACE${F.city?" "+F.city.toUpperCase():""}</p>
+  <h1 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);color:var(--sage);margin-bottom:8px">${F.city?"Nomad Marketplace "+F.city:"Nomad Marketplace"}</h1>
+  <p style="font-size:.92rem;color:var(--text-muted);max-width:550px;margin:0 auto">Curated services from trusted local partners${F.city?" in "+F.city:""}. The travel marketplace${F.city?" "+F.city+" trusts":" you can trust"}.</p>
+</header>
+
+<div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+  <button onclick="F.mainCat='';F.category='';F.subcat='';renderMP()" style="padding:10px 22px;border-radius:50px;font-size:.88rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif;border:2px solid ${!F.mainCat?"var(--sage)":"var(--border)"};background:${!F.mainCat?"var(--sage)":"#fff"};color:${!F.mainCat?"#fff":"var(--text-muted)"}">&#127758; All</button>
+  ${MAIN_CATS.map(mc=>`<button onclick="F.mainCat='${mc.key}';F.category='';F.subcat='';renderMP()" style="padding:10px 22px;border-radius:50px;font-size:.88rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif;border:2px solid ${F.mainCat===mc.key?"var(--sage)":"var(--border)"};background:${F.mainCat===mc.key?"var(--sage)":"#fff"};color:${F.mainCat===mc.key?"#fff":"var(--text-muted)"}">${mc.label}</button>`).join("")}
+</div>
+
+<div class="nm-filters">
+  <div class="nm-filters-head">
+    <h3>&#128269; Filters &amp; Sorting</h3>
+    ${clearBtn}
+  </div>
+  <div class="nm-filters-grid">
+    <div><label class="nm-filter-label">&#128205; City</label><input class="nm-filter-input" list="nm-city-list" placeholder="Type a city..." value="${F.city}" oninput="F.city=this.value;renderMP()"/><datalist id="nm-city-list">${CITIES_LIST.map(c=>`<option value="${c}">`).join("")}</datalist></div>
+    <div><label class="nm-filter-label">&#127991;&#65039; Category</label><select class="nm-filter-select" onchange="F.category=this.value;F.subcat='';if(!this.value)F.date='';renderMP()"><option value="">All Categories</option>${catOptions}</select></div>
+    ${subs.length?`<div><label class="nm-filter-label">&#128193; Sub-Category</label><select class="nm-filter-select" onchange="F.subcat=this.value;renderMP()"><option value="">All Types</option>${subs.map(s=>`<option value="${s}"${F.subcat===s?" selected":""}>${s}</option>`).join("")}</select></div>`:""}
+    <div><label class="nm-filter-label">&#128176; Budget</label><select class="nm-filter-select" onchange="F.budget=this.value;renderMP()">${BUDGETS.map(b=>`<option value="${b==="All Budgets"?"":b}"${F.budget===(b==="All Budgets"?"":b)?" selected":""}>${b}</option>`).join("")}</select></div>
+    <div><label class="nm-filter-label">&#10024; Feature</label><select class="nm-filter-select" onchange="F.feature=this.value;renderMP()"><option value="">All Features</option>${allF.map(f=>`<option value="${f}"${F.feature===f?" selected":""}>${f}</option>`).join("")}</select></div>
+    
+    <div><label class="nm-filter-label">&#128202; Sort By</label><select class="nm-filter-select" onchange="F.sortBy=this.value;renderMP()"><option value="">Default</option><option value="rating"${F.sortBy==="rating"?" selected":""}>&#11088; Highest Rating</option><option value="price_low"${F.sortBy==="price_low"?" selected":""}>&euro; Price: Low &#8594; High</option><option value="price_high"${F.sortBy==="price_high"?" selected":""}>&euro; Price: High &#8594; Low</option></select></div>
+    ${showDate?`<div><label class="nm-filter-label">&#128197; Date</label><input type="date" class="nm-filter-input" value="${F.date}" onchange="F.date=this.value;renderMP()"/></div>`:""}
+  </div>
+</div>
+
+${banner}
+
+<p style="margin:0 0 24px;font-size:1rem;color:var(--text-muted)">Showing <strong style="color:var(--gold)">${fp.length}</strong> verified partner${fp.length!==1?"s":""}${F.subcat?" &middot; "+F.subcat:""}</p>
+
+${cards}
+
+<aside class="nm-seo-content">
+<h2>Nomad Marketplace${F.city?" "+F.city+" —":""} Curated by Nomadly</h2>
+<p>Nomadly is${F.city?" "+F.city+"\'s":""} premier <strong>nomad marketplace</strong> and <strong>travel marketplace</strong>, built for digital nomads, expats, and modern travelers who want to live like locals${F.city?" in "+F.city:""} and across Europe. Every partner is hand-vetted — no random listings, no algorithm noise.</p>
+<p>Whether you\'re looking for accommodation${F.city?" in "+F.city:""}, a private photographer, a wellness retreat, a guided tour, or a co-working space, Nomadly connects you directly with trusted locals who know their city. Browse the <strong>travel marketplace${F.city?" "+F.city:""}</strong> and discover services curated for the way modern travelers actually live.</p>
+<p>From short stays and airport transfers to wedding elopements and relocation packages — Nomadly is the <strong>nomad marketplace</strong> that grows with your journey. Malta is our launchpad. More European cities are launching soon.</p>
+</aside>
+</div>`;
+}
+
+// ── EXTENDED STAYS ──
+function getFilteredEstays(){
+  return ESTAYS.filter(e=>{
+    if(EF.type&&EF.type!=="All Types"&&e.type!==EF.type)return false;
+    if(EF.area&&EF.area!=="All Areas"&&e.area!==EF.area)return false;
+    if(EF.forWho&&EF.forWho!=="All"&&EF.forWho!=="Both"){
+      if(e.forWho!=="both"&&e.forWho.toLowerCase()!==EF.forWho.toLowerCase())return false;
+    }
+    if(EF.maxPrice&&e.pm>parseInt(EF.maxPrice))return false;
+    return true;
+  }).sort((a,b)=>{
+    if(EF.sortBy==="price_low")return a.pm-b.pm;
+    if(EF.sortBy==="price_high")return b.pm-a.pm;
+    if(EF.sortBy==="rating")return b.rating-a.rating;
+    return 0;
+  });
+}
+
+function renderEstays(){
+  const es=getFilteredEstays();
+  const hasF=Object.values(EF).some(v=>v);
+
+  const cards=es.length?`<div class="nm-cards-grid">${es.map(e=>`
+    <article class="nm-ecard" onclick="go('estaydetail',ESTAYS.find(x=>x.id===${e.id}))">
+      <div class="nm-ecard-img">
+        <img src="${e.img}" alt="${e.name}" loading="lazy"/>
+        <span class="nm-ecard-type">${e.type}</span>
+        ${e.verified?'<span class="nm-ecard-vfy">&#10003; Verified</span>':""}
+      </div>
+      <div class="nm-ecard-body">
+        <h3>${e.name}</h3>
+        <p class="nm-ecard-loc">&#128205; ${e.area}, Malta &nbsp;&middot;&nbsp; &#11088; ${e.rating}</p>
+        <div class="nm-ecard-pricing">
+          <div class="nm-ecard-pb"><div class="lbl">Weekly</div><div class="amt">&euro;${e.pw}</div><div class="per">per week</div></div>
+          <div class="nm-ecard-pb"><div class="lbl">Monthly</div><div class="amt">&euro;${e.pm}</div><div class="per">per month</div></div>
+        </div>
+        <div class="nm-ecard-avail"><span class="dot"></span>Available from ${fmtDate(e.avail)} &nbsp;&middot;&nbsp; Min ${e.minStay}</div>
+        <div class="nm-ecard-feats">${e.features.slice(0,4).map(f=>`<span class="nm-ecard-ft">${f}</span>`).join("")}</div>
+        <div class="nm-ecard-cta">VIEW ROOM &#8594;</div>
+      </div>
+    </article>`).join("")}</div>`:
+    '<div class="nm-empty"><div class="icon">&#127968;</div><h3>No stays found</h3><p>Try adjusting your filters.</p></div>';
+
+  const clearEBtn=hasF?'<button class="nm-btn-clear-teal" onclick="clearEF()">&#10005; Clear</button>':""; 
+  $("page-estays").innerHTML=`<div class="nm-marketplace">
+    <div class="nm-estays-hero"><div class="nm-estays-hero-inner">
+      <button class="nm-estays-back" onclick="go('marketplace')">&#8592; Back to Marketplace</button>
+      <h1>Extended Stays Malta</h1>
+      <p class="ep">Private rooms, studios &amp; apartments from local owners. Weekly and monthly pricing for students and nomads who want to stay longer, live deeper, and spend smarter — from 1 week to 11 months.</p>
+      <div class="nm-estays-pills">
+        <span class="nm-estays-pill">&#128197; 1 week to 11 months</span>
+        <span class="nm-estays-pill">&#128273; Private owners, no hotel chains</span>
+        <span class="nm-estays-pill">&#128176; Weekly &amp; monthly rates</span>
+        <span class="nm-estays-pill">&#9989; All listings verified by Nomadly</span>
+      </div>
+    </div></div>
+
+    <div class="nm-estays-filters">
+      <div class="nm-estays-fhead">
+        <h3>&#128269; Filter Extended Stays</h3>
+        ${clearEBtn}
+      </div>
+      <div class="nm-filters-grid">
+        <div><label class="nm-ef-label">&#127968; Property Type</label><select class="nm-eselect" onchange="EF.type=this.value;renderEstays()">${ESTAY_TYPES.map(t=>`<option value="${t}"${EF.type===t?" selected":""}>${t}</option>`).join("")}</select></div>
+        <div><label class="nm-ef-label">&#128205; Area in Malta</label><select class="nm-eselect" onchange="EF.area=this.value;renderEstays()">${ESTAY_AREAS.map(a=>`<option value="${a}"${EF.area===a?" selected":""}>${a}</option>`).join("")}</select></div>
+        <div><label class="nm-ef-label">&#128100; Suitable For</label><select class="nm-eselect" onchange="EF.forWho=this.value;renderEstays()">${ESTAY_FOR.map(f=>`<option value="${f}"${EF.forWho===f?" selected":""}>${f==="All"?"Everyone":f}</option>`).join("")}</select></div>
+        <div><label class="nm-ef-label">&euro; Max Monthly Budget</label><input type="number" class="nm-einput" placeholder="e.g. 900" value="${EF.maxPrice}" oninput="EF.maxPrice=this.value;renderEstays()"/></div>
+        <div><label class="nm-ef-label">&#128202; Sort By</label><select class="nm-eselect" onchange="EF.sortBy=this.value;renderEstays()"><option value="">Default</option><option value="rating"${EF.sortBy==="rating"?" selected":""}>&#11088; Highest Rated</option><option value="price_low"${EF.sortBy==="price_low"?" selected":""}>&euro; Price: Low &#8594; High</option><option value="price_high"${EF.sortBy==="price_high"?" selected":""}>&euro; Price: High &#8594; Low</option></select></div>
+      </div>
+    </div>
+
+    <p style="margin:0 0 24px;font-size:1rem;color:var(--text-muted)">Showing <strong style="color:var(--nt)">${es.length}</strong> available stay${es.length!==1?"s":""} in Malta</p>
+    ${cards}
+
+    <div style="margin-top:48px;background:linear-gradient(135deg,var(--ntl),#c8e9f2);border:2px solid #a8d8e8;border-radius:20px;padding:36px;text-align:center">
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--ntd);margin-bottom:10px">Are you a property owner in Malta?</h3>
+      <p style="font-size:.92rem;color:var(--text-muted);margin-bottom:20px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.6">List your apartment, room or villa on Nomadly Extended Stays and reach students, nomads and expats looking for quality short-term accommodation in Malta.</p>
+      <a href="partner.html#signup" style="display:inline-block;background:linear-gradient(135deg,var(--nt),var(--ntd));color:#fff;padding:13px 32px;border-radius:30px;font-weight:700;font-size:.95rem;text-decoration:none">List Your Property &#8594;</a>
+    </div>
+  </div>`;
+}
+
+// ── ESTAY DETAIL ──
+function renderEstayDetail(){
+  const e=cur.estay;if(!e)return;
+  const forLabel=e.forWho==="both"?"&#127891;&#128187; Students & Nomads":e.forWho==="Students"?"&#127891; Students":"&#128187; Digital Nomads";
+  const forBg=e.forWho==="Students"?"#dbeafe":e.forWho==="Digital Nomads"?"#f0fdf4":"#f5f3ee";
+  const forCol=e.forWho==="Students"?"#1e40af":e.forWho==="Digital Nomads"?"#166534":"var(--text-muted)";
+
+  $("page-estaydetail").innerHTML=`<div class="nm-detail">
+    <button class="nm-btn-back" onclick="go('estays')">&#8592; Back to Extended Stays</button>
+    <div class="nm-detail-grid">
+      <div>
+        <img class="nm-detail-img" src="${e.img}" alt="${e.name}"/>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap">
+          <span style="background:var(--nt);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:700">${e.type}</span>
+          ${e.verified?'<span style="background:#dcfce7;color:#166534;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:700">&#10003; Nomadly Verified</span>':""}
+          <span style="background:${forBg};color:${forCol};padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:700">${forLabel}</span>
+        </div>
+        <h1 style="font-family:'Playfair Display',serif;font-size:1.9rem;margin:10px 0 12px">${e.name}</h1>
+        <div class="nm-detail-meta">
+          <span>&#128205; ${e.area}, Malta</span>
+          <span style="color:var(--nt);font-weight:700">&#11088; ${e.rating}</span>
+          <span>&#128273; Owner: ${e.owner}</span>
+          <span>&#128197; Min: ${e.minStay}</span>
+          <span>&#128197; Max: ${e.maxStay}</span>
+        </div>
+        <p style="font-size:1rem;color:var(--text-muted);line-height:1.8;margin-bottom:24px">${e.desc}</p>
+        <h3 style="font-size:1.1rem;font-weight:700;color:var(--ntd);margin-bottom:14px">Amenities &amp; Features</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px">${e.features.map(f=>`<span style="background:var(--ntl);color:var(--ntd);padding:7px 16px;border-radius:20px;font-size:.82rem;font-weight:600;border:1px solid #a8d8e8">${f}</span>`).join("")}</div>
+        <h3 style="font-size:1.1rem;font-weight:700;color:var(--ntd);margin-bottom:14px">Pricing</h3>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px">
+          <div style="background:var(--ntl);border:2px solid #a8d8e8;border-radius:16px;padding:20px;text-align:center">
+            <div style="font-size:.72rem;font-weight:700;color:var(--nt);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Weekly Rate</div>
+            <div style="font-size:2rem;font-weight:800;color:var(--ntd)">&euro;${e.pw}</div>
+            <div style="font-size:.8rem;color:var(--text-muted)">per week</div>
+          </div>
+          <div style="background:linear-gradient(135deg,var(--ntl),#b8e4f0);border:2px solid var(--nt);border-radius:16px;padding:20px;text-align:center">
+            <div style="font-size:.72rem;font-weight:700;color:var(--nt);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Monthly Rate</div>
+            <div style="font-size:2rem;font-weight:800;color:var(--ntd)">&euro;${e.pm}</div>
+            <div style="font-size:.8rem;color:var(--text-muted)">per month &middot; best value</div>
+          </div>
+        </div>
+        <div style="background:#f0fdf4;border:2px solid #bbf7d0;border-radius:14px;padding:16px 20px;font-size:.88rem;color:#166534;line-height:1.6">
+          <strong>&#128197; Available from:</strong> ${fmtDate(e.avail)} &nbsp;|&nbsp; <strong>Stay:</strong> ${e.minStay} to ${e.maxStay}
+        </div>
+      </div>
+      <div>
+        <div class="nm-enquiry-box" id="nm-estay-enq" style="border-color:#a8d8e8">
+          <h3 style="color:var(--ntd)">&#128140; Enquire About This Stay</h3>
+          <p class="sub">Your message is relayed securely to the owner via Nomadly</p>
+          <div class="nm-form-group"><label class="nm-form-label" style="color:var(--nt)">Name *</label><input class="nm-form-input" id="es-name" style="border-color:#cde9ef"/></div>
+          <div class="nm-form-group"><label class="nm-form-label" style="color:var(--nt)">Email *</label><input class="nm-form-input" id="es-email" type="email" style="border-color:#cde9ef"/></div>
+          <div class="nm-form-group"><label class="nm-form-label" style="color:var(--nt)">Move-in Date *</label><input class="nm-form-input" id="es-movein" type="date" style="border-color:#cde9ef"/></div>
+          <div class="nm-form-group"><label class="nm-form-label" style="color:var(--nt)">Preferred Stay Duration</label>
+            <select class="nm-form-select" id="es-dur" style="border-color:#cde9ef">
+              <option value="">Select</option>
+              <option>1–2 weeks</option><option>3–4 weeks</option>
+              <option>1–2 months</option><option>3–6 months</option><option>6–11 months</option>
+            </select></div>
+          <div class="nm-form-group"><label class="nm-form-label" style="color:var(--nt)">I am a</label>
+            <select class="nm-form-select" id="es-who" style="border-color:#cde9ef">
+              <option value="">Select</option>
+              <option>Digital Nomad</option><option>Student</option>
+              <option>Expat / Relocating</option><option>Other</option>
+            </select></div>
+          <div class="nm-form-group"><label class="nm-form-label" style="color:var(--nt)">Message *</label>
+            <textarea class="nm-form-textarea" id="es-msg" rows="4" placeholder="Tell the owner about yourself and your plans in Malta..." style="border-color:#cde9ef"></textarea></div>
+          <button class="nm-btn-submit-teal" id="es-btn" onclick="submitEstayEnq()">Send Enquiry &#127968;</button>
+          <p style="font-size:.75rem;color:var(--text-muted);margin-top:10px;text-align:center">&#128274; Details shared securely with the owner via Nomadly</p>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+async function submitEstayEnq(){
+  const n=$("es-name").value,e=$("es-email").value,m=$("es-msg").value;
+  if(!n||!e||!m){toast("Fill all required fields","error");return}
+  const btn=$("es-btn");btn.disabled=true;btn.textContent="Sending...";
+  try{await fetch(FU,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({
+    _subject:"&#127968; Extended Stay Enquiry — "+cur.estay.name,_template:"box",_captcha:"false",
+    message:`EXTENDED STAY ENQUIRY via Nomadly
+
+Property: ${cur.estay.name}
+Area: ${cur.estay.area}, Malta
+
+From: ${n} (${e})
+I am a: ${$("es-who").value||"N/A"}
+Move-in: ${$("es-movein").value||"N/A"}
+Duration: ${$("es-dur").value||"N/A"}
+
+Message:
+${m}`
+  })})}catch(err){}
+  $("nm-estay-enq").innerHTML=`<div class="nm-sent-state"><div class="icon">&#127968;</div><h3>Enquiry Sent!</h3><p style="color:var(--text-muted)">Your message has been forwarded to the owner of <strong>${cur.estay.name}</strong>. You'll hear back by email shortly.</p><button class="nm-btn-sage" style="margin-top:20px" onclick="renderEstayDetail()">Send Another</button></div>`;
+  toast("Enquiry sent to owner!","success");
+}
+
+// ── DETAIL ──
+function renderDetail(){
+  const p=cur.partner;if(!p)return;
+  const svcs=p.services.filter(s=>s.a);
+  const tms=["09:00","09:30","10:00","10:30","11:00","11:30","12:00","12:30","13:00","13:30","14:00","14:30","15:00","15:30","16:00","16:30","17:00","17:30","18:00","18:30","19:00"];
+  const pubRevs=REVIEWS.filter(r=>r.partnerId===p.id&&r.status==="approved");
+  const avgR=pubRevs.length?(pubRevs.reduce((s,r)=>s+r.rating,0)/pubRevs.length).toFixed(1):"0";
+  reviewRating=0;
+
+  const svcsHtml=svcs.map(s=>{
+    const inCart=isInCart(p.id,s.n);
+    const atcBtn=`<button class="nm-btn-atc${inCart?' in-cart':''}" onclick="addToCart(${p.id},'${s.n.replace(/'/g,"\\'")}',${s.p},'${p.img}')">${inCart?'✓ In Cart':'🛒 Add to Cart'}</button>`;
+    if(s.img)return `<div class="nm-svc-card"><img class="nm-svc-card-img" src="${s.img}" alt="${s.n}"/><div class="nm-svc-card-body"><div class="name">${s.n}</div>${s.desc?`<div class="desc">${s.desc}</div>`:""}<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px"><div class="price">&euro;${s.p} ${nc(s.p)}</div>${atcBtn}</div></div></div>`;
+    return `<div class="nm-svc-row"><span class="name">${s.n}${s.desc?` <span style="font-weight:400;color:var(--text-muted);font-size:.8rem">— ${s.desc}</span>`:""}</span><span style="display:flex;align-items:center;gap:8px"><span class="price">&euro;${s.p}</span>${nc(s.p)}${atcBtn}</span></div>`;
+  }).join("");
+
+  let revHtml=`<div class="nm-pub-reviews"><h2>Reviews ${pubRevs.length?`<span style="font-size:1rem;color:var(--gold)">${avgR} &#11088; (${pubRevs.length})</span>`:""}</h2>`;
+  if(pubRevs.length)revHtml+=pubRevs.map(r=>{
+    const stars='★'.repeat(r.rating)+'☆'.repeat(5-r.rating);
+    const vfy=r.verified?' <span style="font-size:.7rem;color:var(--sage)">✓ Verified</span>':'';
+    return `<div class="nm-pub-rev"><div class="nm-pub-rev-head"><div class="nm-pub-rev-author"><div class="nm-pub-rev-avatar">${r.author[0]}</div><div><strong style="font-size:.9rem">${r.author}</strong>${vfy}<br/><span style="font-size:.78rem;color:var(--text-muted)">${r.service}</span></div></div><div style="color:var(--gold);font-size:.9rem">${stars}</div></div><p class="nm-pub-rev-text">"${r.text}"</p><div style="font-size:.78rem;color:var(--text-muted)">${fmtDate(r.date)}</div></div>`;
+  }).join("");
+  else revHtml+='<p style="color:var(--text-muted);font-style:italic">No reviews yet. Be the first!</p>';
+  revHtml+=`<div class="nm-add-review-box" id="add-review-box">
+    <h4 style="font-size:1rem;font-weight:700;color:var(--sage);margin-bottom:16px">&#9997;&#65039; Leave a Review</h4>
+    <div class="nm-form-group"><label class="nm-form-label">Your Name *</label><input class="nm-form-input" id="rv-name"/></div>
+    <div class="nm-form-group"><label class="nm-form-label">Email *</label><input class="nm-form-input" id="rv-email" type="email"/></div>
+    <div class="nm-form-group"><label class="nm-form-label">Service Used</label><select class="nm-form-select" id="rv-svc"><option value="">Select</option>${svcs.map(s=>`<option>${s.n}</option>`).join("")}</select></div>
+    <div class="nm-form-group"><label class="nm-form-label">Rating *</label><div class="nm-star-picker" id="star-picker">${[1,2,3,4,5].map(i=>`<span onclick="setStars(${i})" id="star-${i}">&#9734;</span>`).join("")}</div></div>
+    <div class="nm-form-group"><label class="nm-form-label">Your Review *</label><textarea class="nm-form-textarea" id="rv-text" rows="4" placeholder="Share your experience..."></textarea></div>
+    <button class="nm-btn-submit" onclick="submitReview()">Submit Review</button>
+    <p style="font-size:.78rem;color:var(--text-muted);margin-top:8px;text-align:center">Reviews are moderated before appearing.</p>
+  </div></div>`;
+
+  
+  $("page-detail").innerHTML=`<div class="nm-detail">
+    <button class="nm-btn-back" onclick="go('marketplace')">&#8592; Back to Marketplace</button>
+    <div class="nm-detail-grid">
+      <div>
+        <img class="nm-detail-img" src="${p.img}" alt="${p.name}"/>
+        <h1>${p.name}</h1>
+        <div class="nm-detail-meta">
+          <span>&#128205; ${p.city}</span>
+          <span class="gold">&#11088; ${p.rating}${pubRevs.length?` (${pubRevs.length} reviews)`:""}</span>
+          <span>&#127991;&#65039; ${p.cat}${p.subcat?" &middot; "+p.subcat:""}</span>
+          ${nc(p.price)}
+        </div>
+        <p class="nm-detail-desc">${p.desc}</p>
+        <div class="nm-detail-features">${p.features.map(f=>`<span>${f}</span>`).join("")}</div>
+        <h3 style="font-size:1.2rem;font-weight:700;color:var(--sage);margin-bottom:16px">Services &amp; Pricing</h3>
+        ${svcsHtml}
+        ${revHtml}
+      </div>
+      <div>
+        <div style="background:var(--sage-light);border:2px solid var(--border);border-radius:14px;padding:14px 16px;margin-bottom:12px;font-size:.82rem;color:var(--sage);line-height:1.55">
+            <strong>💡 How it works:</strong> Add services to your cart, send an enquiry, and once the partner confirms availability on their dashboard, you'll be able to pay your 15% deposit to lock in your booking.
+            ${cart.length>0?`<br/><button onclick="toggleCart()" style="margin-top:8px;background:var(--gold);color:#fff;border:none;padding:7px 16px;border-radius:20px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:'Manrope',sans-serif">🛒 View Cart (${cart.length} item${cart.length>1?'s':''})</button>`:''}
+          </div>
+          <div class="nm-enquiry-box" id="nm-enq-form">
+          <h3>Send an Enquiry</h3>
+          <p class="sub">Relayed through Nomadly</p>
+          <div class="nm-form-group"><label class="nm-form-label">Name *</label><input class="nm-form-input" id="enq-name"/></div>
+          <div class="nm-form-group"><label class="nm-form-label">Email *</label><input class="nm-form-input" id="enq-email" type="email"/></div>
+          <div class="nm-form-group"><label class="nm-form-label">Preferred Date</label><input class="nm-form-input" id="enq-date" type="date"/></div>
+          <div class="nm-form-group"><label class="nm-form-label">Preferred Time</label><select class="nm-form-select" id="enq-time"><option value="">Select</option>${tms.map(t=>`<option>${t}</option>`).join("")}</select></div>
+          <div class="nm-form-group"><label class="nm-form-label">Location / Address</label><input class="nm-form-input" id="enq-loc" placeholder="Hotel, address, or at your studio"/></div>
+          <div class="nm-form-group"><label class="nm-form-label">Service</label><select class="nm-form-select" id="enq-svc"><option value="">Select</option>${svcs.map(s=>`<option value="${s.n}">${s.n} — &euro;${s.p}</option>`).join("")}</select></div>
+          <div class="nm-form-group"><label class="nm-form-label">Message *</label><textarea class="nm-form-textarea" id="enq-msg" rows="4"></textarea></div>
+          <button class="nm-btn-submit" id="enq-btn" onclick="submitEnq()">Send Enquiry &#9993;&#65039;</button>
+          <p style="font-size:.75rem;color:var(--text-muted);margin-top:12px;text-align:center">&#128274; Secure booking via Nomadly</p>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
+function setStars(n){reviewRating=n;for(let i=1;i<=5;i++){const el=$("star-"+i);if(el){el.textContent=i<=n?"★":"☆";el.classList.toggle("active",i<=n)}}}
+
+async function submitReview(){
+  const name=$("rv-name").value,email=$("rv-email").value,text=$("rv-text").value;
+  if(!name||!email||!text||!reviewRating){toast("Fill all fields and select a rating","error");return}
+  REVIEWS.push({id:Date.now(),author:name,email,rating:reviewRating,text,date:new Date().toISOString().split("T")[0],service:$("rv-svc").value||"General",partnerId:cur.partner.id,verified:false,status:"pending"});
+  $("add-review-box").innerHTML='<div class="nm-sent-state" style="padding:20px 0"><div class="icon">&#11088;</div><h3>Thank You!</h3><p style="color:var(--text-muted)">Your review has been submitted for moderation.</p></div>';
+  toast("Review submitted!","success");
+}
+
+async function submitEnq(){
+  const n=$("enq-name").value,e=$("enq-email").value,m=$("enq-msg").value;
+  if(!n||!e||!m){toast("Fill required fields","error");return}
+  const btn=$("enq-btn");btn.disabled=true;btn.textContent="Sending...";
+  const svc=$("enq-svc").value||"General",dt=$("enq-date").value,tm=$("enq-time").value,loc=$("enq-loc").value;
+  await saveEnquiryToFirestore({partnerName:cur.partner.name,partnerId:cur.partner.id,service:svc,name:n,email:e,date:dt||'',time:tm||'',location:loc||'',message:m,status:'new'});
+  try{await fetch(FU,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({
+    _subject:`&#128140; Enquiry for ${cur.partner.name} — ${svc}`,_template:"box",_captcha:"false",
+    message:`NEW ENQUIRY via Nomadly
+
+Partner: ${cur.partner.name} (${cur.partner.city})
+From: ${n} (${e})
+Service: ${svc}
+Date: ${dt||"N/A"}
+Time: ${tm||"N/A"}
+Location: ${loc||"N/A"}
+
+Message:
+${m}`
+  })})}catch(err){}
+  $("nm-enq-form").innerHTML=`<div class="nm-sent-state"><div class="icon">&#9993;&#65039;</div><h3>Enquiry Sent!</h3><p style="color:var(--text-muted)">Sent to ${cur.partner.name} via Nomadly.</p><button class="nm-btn-sage" style="margin-top:20px" onclick="renderDetail()">Send Another</button></div>`;
+  toast("Enquiry sent!","success");
+}
+
+function clearF(){F={city:'',budget:'',category:'',feature:'',date:'',mainCat:'',travelStyle:'',subcat:'',sortBy:''};renderMP();}
+function clearEF(){EF={type:'',area:'',forWho:'',maxPrice:'',sortBy:''};renderEstays();}
+
+// ══════════════════════════════════════════════
+// CART SYSTEM
+// ══════════════════════════════════════════════
+let cart = []; // {id, partnerId, partnerName, partnerImg, svcName, price, date, time, status:'pending'|'confirmed'}
+
+function cartItemId(partnerId, svcName){ return partnerId + '::' + svcName; }
+
+function addToCart(partnerId, svcName, price, img){
+  const p = PARTNERS.find(x => x.id === partnerId);
+  if(!p) return;
+  const cid = cartItemId(partnerId, svcName);
+  if(cart.find(c => c.id === cid)){
+    toast(svcName + ' already in cart', 'error');
+    return;
+  }
+  cart.push({
+    id: cid,
+    partnerId,
+    partnerName: p.name,
+    partnerImg: img || p.img,
+    svcName,
+    price,
+    date: '',
+    time: '',
+    status: 'pending' // 'pending' until partner confirms
+  });
+  updateCartUI();
+  toast('✓ Added to cart — ' + svcName, 'success');
+  // Re-render detail page to update button states
+  if(cur.page === 'detail') renderDetail();
+}
+
+function removeFromCart(cid){
+  cart = cart.filter(c => c.id !== cid);
+  updateCartUI();
+  renderCartBody();
+  if(cur.page === 'detail') renderDetail();
+}
+
+function isInCart(partnerId, svcName){
+  return !!cart.find(c => c.id === cartItemId(partnerId, svcName));
+}
+
+function cartTotal(){
+  return cart.reduce((s, c) => s + c.price, 0);
+}
+
+function cartDeposit(){
+  return Math.round(cartTotal() * 0.15 * 100) / 100;
+}
+
+function allConfirmed(){
+  return cart.length > 0 && cart.every(c => c.status === 'confirmed');
+}
+
+function hasAnyItem(){
+  return cart.length > 0;
+}
+
+function updateCartUI(){
+  const badge = $('cart-badge');
+  const fab = $('cart-fab');
+  if(!badge) return;
+  if(cart.length > 0){
+    badge.textContent = cart.length;
+    badge.classList.remove('hide');
+    const db=$('dev-bar');if(db)db.style.display='block';
+  } else {
+    badge.classList.add('hide');
+    const db=$('dev-bar');if(db)db.style.display='none';
+  }
+  renderCartBody();
+}
+
+function toggleCart(){
+  const drawer = $('cart-drawer');
+  const overlay = $('cart-overlay');
+  drawer.classList.toggle('open');
+  overlay.classList.toggle('open');
+  renderCartBody();
+}
+
+function renderCartBody(){
+  const body = $('cart-body');
+  const foot = $('cart-foot');
+  const confirmNote = $('cart-confirm-note');
+  const checkoutBtn = $('cart-checkout-btn');
+  if(!body) return;
+
+  if(cart.length === 0){
+    body.innerHTML = '<div class="nm-cart-empty"><div class="icon">🛒</div><p>Your cart is empty.<br/>Add services from any partner page.</p></div>';
+    if(foot) foot.style.display = 'none';
+    return;
+  }
+
+  body.innerHTML = cart.map(c => `
+    <div class="nm-cart-item">
+      <div class="nm-cart-item-top">
+        <img class="nm-cart-item-img" src="${c.partnerImg}" alt="${c.partnerName}"/>
+        <div class="nm-cart-item-info">
+          <div class="nm-cart-item-partner">${c.partnerName}</div>
+          <div class="nm-cart-item-name">${c.svcName}</div>
+          <div class="nm-cart-item-price">€${c.price.toLocaleString()}</div>
+          <div>
+            <span class="nm-cart-item-status ${c.status}">
+              ${c.status === 'confirmed' ? '✓ Availability Confirmed' : '⏳ Awaiting Confirmation'}
+            </span>
+          </div>
+        </div>
+        <button class="nm-cart-item-remove" onclick="removeFromCart('${c.id}')" title="Remove">✕</button>
+      </div>
+      ${c.date || c.time ? '<div class="nm-cart-item-meta">' + (c.date ? '📅 ' + c.date : '') + (c.time ? ' · 🕐 ' + c.time : '') + '</div>' : ''}
+    </div>
+  `).join('');
+
+  // Summary
+  const total = cartTotal();
+  const deposit = cartDeposit();
+  const confirmed = allConfirmed();
+
+  $('cart-summary').innerHTML = `
+    <div class="nm-cart-summary-row"><span>Subtotal (${cart.length} service${cart.length > 1 ? 's' : ''})</span><span>€${total.toLocaleString()}</span></div>
+    <div class="nm-cart-summary-row total"><span>Total</span><span>€${total.toLocaleString()}</span></div>
+    <div class="nm-cart-summary-row deposit"><span>Deposit to pay now (15%)</span><span>€${deposit.toFixed(2)}</span></div>
+    <p class="nm-cart-summary-note">You pay 15% now to secure your booking. The remaining 85% is paid directly to the partner.</p>
+  `;
+
+  // Confirm note & checkout button state
+  if(!confirmed){
+    confirmNote.classList.add('show');
+    checkoutBtn.disabled = true;
+    checkoutBtn.classList.add('waiting');
+    checkoutBtn.innerHTML = '⏳ Waiting for Partner Confirmation';
+  } else {
+    confirmNote.classList.remove('show');
+    checkoutBtn.disabled = false;
+    checkoutBtn.classList.remove('waiting');
+    checkoutBtn.innerHTML = '💳 Pay €' + deposit.toFixed(2) + ' Deposit';
+  }
+
+  foot.style.display = 'block';
+}
+
+// ── Partner confirms availability (simulated — normally triggered from partner dashboard) ──
+function partnerConfirm(cid){
+  const item = cart.find(c => c.id === cid);
+  if(item){ item.status = 'confirmed'; updateCartUI(); }
+}
+
+// ── Demo: confirm all (for testing — remove in production) ──
+function devConfirmAll(){
+  cart.forEach(c => c.status = 'confirmed');
+  updateCartUI();
+  toast('All items confirmed by partners ✓', 'success');
+}
+
+// ── CHECKOUT ──
+function openCheckout(){
+  if(!allConfirmed()) return;
+  // Require auth before checkout
+  if(!window.currentUser){ openAuth('checkout'); return; }
+
+  const modal = $('checkout-modal');
+  const body  = $('checkout-body');
+  const total   = cartTotal();
+  const deposit = cartDeposit();
+  const depositCents = Math.round(deposit * 100);
+
+  body.innerHTML = `
+    <div class="nm-checkout-items">
+      <h4 style="font-size:.88rem;font-weight:700;color:var(--sage);margin-bottom:12px">Order Summary</h4>
+      ${cart.map(c=>`
+        <div class="nm-checkout-item">
+          <span><strong>${c.svcName}</strong><br/><span style="font-size:.78rem;color:var(--text-muted)">${c.partnerName}</span></span>
+          <span style="font-weight:700">€${c.price.toLocaleString()}</span>
+        </div>`).join('')}
+    </div>
+    <div class="nm-checkout-breakdown">
+      <div class="nm-checkout-breakdown-row subtotal"><span>Subtotal</span><span>€${total.toLocaleString()}</span></div>
+      <div class="nm-checkout-breakdown-row fee"><span>Nomadly platform fee</span><span>Included</span></div>
+      <div class="nm-checkout-breakdown-row deposit-line"><span>🔒 Deposit to pay now (15%)</span><span>€${deposit.toFixed(2)}</span></div>
+      <p class="nm-checkout-breakdown-note">This deposit secures your booking. The remaining <strong>€${(total-deposit).toFixed(2)}</strong> (85%) is paid directly to the partner on the day of service. All amounts in EUR.</p>
+    </div>
+    <div class="nm-stripe-mock" id="stripe-card-section">
+      <h4>🔒 Card Details <span style="font-size:.72rem;font-weight:400;color:var(--text-muted);margin-left:4px">Powered by Stripe</span></h4>
+      <div id="stripe-card-element" style="background:#fff;border:2px solid var(--border);border-radius:10px;padding:14px;margin-bottom:10px;min-height:44px"></div>
+      <div id="stripe-card-errors" style="color:#dc2626;font-size:.8rem;min-height:18px;margin-bottom:8px"></div>
+    </div>
+    <button class="nm-btn-pay" id="stripe-pay-btn" onclick="processPayment(${depositCents})">
+      🔒 Pay €${deposit.toFixed(2)} Deposit Now
+    </button>
+    <p style="font-size:.72rem;color:var(--text-muted);text-align:center;margin-top:10px">128-bit SSL encrypted · Powered by Stripe</p>
+  `;
+
+  modal.classList.add('open');
+
+  // Mount Stripe Elements
+  if(!window._stripe){
+    window._stripe = Stripe('pk_live_51RgnuHLiLv1r3mOloamS4ylLCt2tpWb2oM7oc5IzUp9w1Apj93I0GpevukgNvX0KIT4OIe4RknQihg58TizVF0rE00iZ5i3b3e');
+  }
+  const elements = window._stripe.elements();
+  window._stripeCard = elements.create('card',{
+    style:{
+      base:{fontFamily:"'Manrope',sans-serif",fontSize:'16px',color:'#2d3a28','::placeholder':{color:'#9ca3af'}},
+      invalid:{color:'#dc2626'}
+    }
+  });
+  window._stripeCard.mount('#stripe-card-element');
+  window._stripeCard.on('change', e => {
+    $('stripe-card-errors').textContent = e.error ? e.error.message : '';
+  });
+}
+
+
+function closeCheckout(){
+  $('checkout-modal').classList.remove('open');
+}
+
+async function processPayment(depositCents){
+  const btn = $('stripe-pay-btn');
+  btn.disabled = true;
+  btn.innerHTML = '⏳ Processing...';
+  $('stripe-card-errors').textContent = '';
+
+  try {
+    // ── Create PaymentIntent via Firebase Cloud Function ─────────────────
+    // NOTE: Deploy the Cloud Function in /functions/index.js (provided separately).
+    // The function endpoint is: https://create-payment-intent-301200900745.europe-west1.run.app
+    const fnUrl = 'https://create-payment-intent-301200900745.europe-west1.run.app';
+    const fbToken = window.currentUser ? await window.currentUser.getIdToken() : null;
+
+    const piRes = await fetch(fnUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        ...(fbToken ? {'Authorization': 'Bearer ' + fbToken} : {})
+      },
+      body: JSON.stringify({
+        amount: depositCents,        // in cents
+        currency: 'eur',
+        description: 'Nomadly deposit — ' + cart.map(c=>c.svcName).join(', '),
+        userId: window.currentUser?.uid || 'guest',
+        items: cart.map(c=>({partner:c.partnerName, service:c.svcName, price:c.price}))
+      })
+    });
+
+    if(!piRes.ok){
+      const errData = await piRes.json().catch(()=>({}));
+      throw new Error(errData.error || 'Could not initialise payment. Please try again.');
+    }
+    const { clientSecret } = await piRes.json();
+
+    // ── Confirm card payment with Stripe.js ──────────────────────────────
+    const { paymentIntent, error } = await window._stripe.confirmCardPayment(clientSecret, {
+      payment_method: {
+        card: window._stripeCard,
+        billing_details: {
+          name:  window.currentUser?.displayName || 'Guest',
+          email: window.currentUser?.email || ''
+        }
+      }
+    });
+
+    if(error){
+      $('stripe-card-errors').textContent = error.message;
+      btn.disabled = false;
+      btn.innerHTML = '🔒 Pay Deposit Now';
+      return;
+    }
+
+    // ── Payment succeeded — save booking to Firestore ────────────────────
+    if(window._fb && window.currentUser){
+      const { db, collection, addDoc, serverTimestamp } = window._fb;
+      await addDoc(collection(db, 'bookings'), {
+        userId:          window.currentUser.uid,
+        userEmail:       window.currentUser.email,
+        userName:        window.currentUser.displayName || '',
+        paymentIntentId: paymentIntent.id,
+        amountPaid:      depositCents / 100,
+        currency:        'eur',
+        items:           cart.map(c=>({ partnerId:c.partnerId, partnerName:c.partnerName, service:c.svcName, fullPrice:c.price })),
+        status:          'deposit_paid',
+        createdAt:       serverTimestamp()
+      });
+    }
+
+    // ── Show success ─────────────────────────────────────────────────────
+    const deposit = depositCents / 100;
+    $('checkout-body').innerHTML = `
+      <div class="nm-pay-success">
+        <div class="icon">🎉</div>
+        <h3>Booking Secured!</h3>
+        <p>Your deposit of <strong>€${deposit.toFixed(2)}</strong> has been received.</p>
+        <p>A confirmation has been sent to <strong>${window.currentUser?.email || 'you'}</strong> and each partner. The remaining balance is paid directly on the day.</p>
+        <div style="background:var(--sage-light);border-radius:12px;padding:14px;margin:16px 0;font-size:.82rem;color:var(--sage);line-height:1.7">
+          ${cart.map(c=>`✓ <strong>${c.svcName}</strong> with ${c.partnerName}`).join('<br/>')}
+        </div>
+        <p style="font-size:.75rem;color:var(--text-muted)">Payment ref: ${paymentIntent.id}</p>
+        <button onclick="closeCheckout();cart=[];updateCartUI();" class="nm-btn-submit" style="margin-top:12px">Done</button>
+      </div>`;
+
+  } catch(err){
+    console.error('Payment error:', err);
+    $('stripe-card-errors').textContent = err.message || 'Payment failed. Please try again.';
+    btn.disabled = false;
+    btn.innerHTML = '🔒 Pay Deposit Now';
+  }
+}
+
+
+// ══════════════════════════════════════════════
+
+// ══════════════════════════════════════════════
+// FIREBASE AUTH
+// ══════════════════════════════════════════════
+window.currentUser = null;
+let _authCallback = null; // action to run after login
+
+function openAuth(callback){
+  $('auth-modal').classList.add('open');
+  _authCallback = callback || null;
+  $('auth-error').classList.remove('show');
+}
+function closeAuth(){
+  $('auth-modal').classList.remove('open');
+}
+function switchAuthTab(tab){
+  $('tab-login').classList.toggle('active', tab==='login');
+  $('tab-signup').classList.toggle('active', tab==='signup');
+  $('auth-form-login').style.display  = tab==='login'  ? '' : 'none';
+  $('auth-form-signup').style.display = tab==='signup' ? '' : 'none';
+  $('auth-error').classList.remove('show');
+}
+
+function showAuthError(msg){
+  const el = $('auth-error');
+  el.textContent = msg;
+  el.classList.add('show');
+}
+
+async function authGoogle(){
+  if(!window._fb){ showAuthError('Firebase is still loading. Please wait a moment and try again.'); return; }
+  try {
+    const { auth, gProvider, signInWithPopup, signInWithRedirect, getRedirectResult } = window._fb;
+    gProvider.setCustomParameters({ prompt: 'select_account' });
+    // Use redirect in iframe (Squarespace), popup when standalone
+    const inIframe = window.self !== window.top;
+    if(inIframe){
+      await signInWithRedirect(auth, gProvider);
+      // Page will reload; result handled in init() via getRedirectResult
+    } else {
+      const result = await signInWithPopup(auth, gProvider);
+      await afterAuth(result.user);
+    }
+  } catch(e){
+    const msgs = {
+      'auth/popup-blocked':           'Popup was blocked. Please allow popups for this site and try again.',
+      'auth/popup-closed-by-user':    'Sign-in window was closed. Please try again.',
+      'auth/unauthorized-domain':     'This domain is not authorised. Add it in Firebase Console → Authentication → Settings → Authorized domains.',
+      'auth/operation-not-allowed':   'Google sign-in is not enabled. Enable it in Firebase Console → Authentication → Sign-in method.',
+      'auth/cancelled-popup-request': '',
+    };
+    const msg = msgs[e.code] || e.message || 'Google sign-in failed.';
+    if(msg) showAuthError(msg);
+    console.error('Google auth error:', e.code, e.message);
+  }
+}
+
+async function authEmail(mode){
+  const { auth, signInWithEmailAndPassword, createUserWithEmailAndPassword, updateProfile } = window._fb;
+  const email = mode==='login' ? $('auth-email').value : $('auth-email-s').value;
+  const pass  = mode==='login' ? $('auth-password').value : $('auth-password-s').value;
+  const name  = mode==='signup' ? $('auth-name').value : '';
+  if(!email || !pass){ showAuthError('Please fill in all fields.'); return; }
+  try {
+    let result;
+    if(mode==='login'){
+      result = await signInWithEmailAndPassword(auth, email, pass);
+    } else {
+      result = await createUserWithEmailAndPassword(auth, email, pass);
+      if(name) await updateProfile(result.user, { displayName: name });
+    }
+    await afterAuth(result.user);
+  } catch(e){
+    const msgs = {
+      'auth/user-not-found':       'No account found with that email.',
+      'auth/wrong-password':       'Incorrect password.',
+      'auth/email-already-in-use': 'An account with this email already exists.',
+      'auth/weak-password':        'Password must be at least 6 characters.',
+      'auth/invalid-email':        'Please enter a valid email address.',
+      'auth/invalid-credential':   'Invalid email or password.',
+    };
+    showAuthError(msgs[e.code] || e.message || 'Authentication failed.');
+  }
+}
+
+async function afterAuth(user){
+  window.currentUser = user;
+  closeAuth();
+  updateAuthUI();
+  toast('Welcome, ' + (user.displayName || user.email) + '! 👋', 'success');
+  // Save/update user profile in Firestore
+  if(window._fb){
+    const { db, doc, setDoc, serverTimestamp } = window._fb;
+    await setDoc(doc(db, 'users', user.uid), {
+      uid:         user.uid,
+      email:       user.email,
+      displayName: user.displayName || '',
+      photoURL:    user.photoURL || '',
+      lastSeen:    serverTimestamp()
+    }, { merge: true });
+  }
+  // Execute deferred action (e.g. open checkout)
+  if(_authCallback === 'checkout'){ _authCallback = null; openCheckout(); }
+}
+
+async function authSignOut(){
+  const { auth, signOut } = window._fb;
+  await signOut(auth);
+  window.currentUser = null;
+  closeDropdown();
+  updateAuthUI();
+  toast('Signed out.', 'success');
+}
+
+function updateAuthUI(){
+  const area = $('nav-auth-area');
+  if(!area) return;
+  if(window.currentUser){
+    const u = window.currentUser;
+    const initial = (u.displayName || u.email || '?')[0].toUpperCase();
+    const avatarContent = u.photoURL
+      ? `<img src="${u.photoURL}" alt="${initial}"/>`
+      : initial;
+    area.innerHTML = `
+      <button class="nm-nav-avatar" onclick="toggleDropdown()" title="${u.displayName || u.email}">
+        ${avatarContent}
+      </button>`;
+    // Update dropdown name
+    const dd = $('dd-username');
+    if(dd) dd.textContent = u.displayName || u.email;
+  } else {
+    area.innerHTML = `<button class="nm-btn-gold" onclick="openAuth()">Get Started</button>`;
+  }
+}
+
+function toggleDropdown(){
+  $('nav-dropdown').classList.toggle('open');
+}
+function closeDropdown(){
+  $('nav-dropdown').classList.remove('open');
+}
+// Close dropdown on outside click
+document.addEventListener('click', e => {
+  const dd = $('nav-dropdown');
+  const avatar = document.querySelector('.nm-nav-avatar');
+  if(dd && !dd.contains(e.target) && e.target !== avatar){
+    dd.classList.remove('open');
+  }
+});
+
+// ══════════════════════════════════════════════
+// FIRESTORE — Load Partners
+// ══════════════════════════════════════════════
+async function loadPartnersFromFirestore(){
+  if(!window._fb) return; // Firebase not ready
+  try {
+    const { db, collection, getDocs } = window._fb;
+    const snap = await getDocs(collection(db, 'partners'));
+    if(snap.empty){
+      // Firestore has no partners yet — seed from local array then use local
+      console.info('Nomadly: No partners in Firestore yet. Using local data. Run seedPartners() in console to seed.');
+      return;
+    }
+    const loaded = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+    // Merge with local PARTNERS (Firestore takes priority by id)
+    loaded.forEach(fp => {
+      const idx = PARTNERS.findIndex(p => String(p.id) === String(fp.id));
+      if(idx >= 0) PARTNERS[idx] = { ...PARTNERS[idx], ...fp };
+      else PARTNERS.push(fp);
+    });
+    console.info('Nomadly: Loaded', loaded.length, 'partners from Firestore');
+  } catch(e){
+    console.warn('Nomadly: Firestore partner load failed, using local data.', e.message);
+  }
+}
+
+// Utility: seed local PARTNERS array to Firestore (run once from console)
+window.seedPartners = async function(){
+  if(!window._fb){ console.error('Firebase not ready'); return; }
+  const { db, doc, setDoc } = window._fb;
+  for(const p of PARTNERS){
+    await setDoc(doc(db, 'partners', String(p.id)), p);
+    console.log('Seeded:', p.name);
+  }
+  console.log('All partners seeded to Firestore!');
+};
+
+// Save enquiry to Firestore when submitted
+async function saveEnquiryToFirestore(data){
+  if(!window._fb) return;
+  try {
+    const { db, collection, addDoc, serverTimestamp } = window._fb;
+    await addDoc(collection(db, 'enquiries'), {
+      ...data,
+      userId:    window.currentUser?.uid || null,
+      userEmail: window.currentUser?.email || data.email || null,
+      createdAt: serverTimestamp()
+    });
+  } catch(e){
+    console.warn('Enquiry Firestore save failed:', e.message);
+  }
+}
+
+// ══════════════════════════════════════════════
+
+
+// Init
+async function init(){
+  // Wait briefly for Firebase module to expose _fb
+  await new Promise(r => setTimeout(r, 500));
+  // Handle Google redirect result (used when in iframe/Squarespace)
+  if(window._fb){
+    try {
+      const { auth, getRedirectResult } = window._fb;
+      const result = await getRedirectResult(auth);
+      if(result && result.user) await afterAuth(result.user);
+    } catch(e){ console.warn('Redirect result:', e.message); }
+  }
+  await loadPartnersFromFirestore();
+  renderHome();
+}
+init();
+</script>
+
+
+<!-- AUTH MODAL -->
+<div class="nm-auth-modal" id="auth-modal">
+  <div class="nm-auth-bg" onclick="closeAuth()"></div>
+  <div class="nm-auth-box">
+    <button class="nm-auth-close" onclick="closeAuth()">✕</button>
+    <div class="nm-auth-header">
+      <div class="nm-auth-tabs">
+        <button class="nm-auth-tab active" id="tab-login" onclick="switchAuthTab('login')">Sign In</button>
+        <button class="nm-auth-tab" id="tab-signup" onclick="switchAuthTab('signup')">Create Account</button>
+      </div>
+    </div>
+    <div class="nm-auth-body">
+      <div class="nm-auth-error" id="auth-error"></div>
+      <button class="nm-btn-google" onclick="authGoogle()">
+        <svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        Continue with Google
+      </button>
+      <div class="nm-auth-or">or</div>
+      <div id="auth-form-login">
+        <div class="nm-form-group"><label class="nm-form-label">Email</label><input class="nm-form-input" id="auth-email" type="email" placeholder="your@email.com"/></div>
+        <div class="nm-form-group"><label class="nm-form-label">Password</label><input class="nm-form-input" id="auth-password" type="password" placeholder="••••••••"/></div>
+        <button class="nm-btn-submit" onclick="authEmail('login')">Sign In</button>
+      </div>
+      <div id="auth-form-signup" style="display:none">
+        <div class="nm-form-group"><label class="nm-form-label">Full Name</label><input class="nm-form-input" id="auth-name" placeholder="Your name"/></div>
+        <div class="nm-form-group"><label class="nm-form-label">Email</label><input class="nm-form-input" id="auth-email-s" type="email" placeholder="your@email.com"/></div>
+        <div class="nm-form-group"><label class="nm-form-label">Password</label><input class="nm-form-input" id="auth-password-s" type="password" placeholder="At least 6 characters"/></div>
+        <button class="nm-btn-submit" onclick="authEmail('signup')">Create Account</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAV DROPDOWN (positioned by JS) -->
+<div class="nm-nav-dropdown" id="nav-dropdown">
+  <div class="nm-nav-dd-name" id="dd-username">Loading...</div>
+  <div class="nm-nav-dd-divider"></div>
+  <div class="nm-nav-dd-item" onclick="closeDropdown();go('marketplace')">🛒 Marketplace</div>
+  <div class="nm-nav-dd-item" onclick="closeDropdown()">📋 My Bookings</div>
+  <div class="nm-nav-dd-divider"></div>
+  <div class="nm-nav-dd-item" onclick="authSignOut()" style="color:#dc2626">🚪 Sign Out</div>
+</div>
+
+<!-- DEV CONFIRM HELPER (remove in production) -->
+<div id="dev-bar" style="display:none;position:fixed;top:75px;right:20px;z-index:1500;background:#1e293b;color:#fff;padding:10px 16px;border-radius:12px;font-size:.78rem;font-family:Manrope,sans-serif;box-shadow:0 4px 20px rgba(0,0,0,.3)">
+  🔧 Dev Mode: <button onclick="devConfirmAll()" style="background:#16a34a;color:#fff;border:none;padding:5px 12px;border-radius:8px;font-size:.75rem;font-weight:700;cursor:pointer;margin-left:6px">Simulate Partner Confirm All</button>
+  <button onclick="$('dev-bar').style.display='none'" style="background:none;color:rgba(255,255,255,.5);border:none;cursor:pointer;margin-left:8px;font-size:.9rem">✕</button>
+</div>
+<!-- CART FAB -->
+<button class="nm-cart-fab" onclick="toggleCart()" id="cart-fab" title="View Cart">
+  🛒<span class="nm-cart-badge hide" id="cart-badge">0</span>
+</button>
+
+<!-- CART OVERLAY -->
+<div class="nm-cart-overlay" id="cart-overlay" onclick="toggleCart()"></div>
+
+<!-- CART DRAWER -->
+<div class="nm-cart-drawer" id="cart-drawer">
+  <div class="nm-cart-head">
+    <h3>🛒 Your Cart</h3>
+    <button class="nm-cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="nm-cart-body" id="cart-body"></div>
+  <div class="nm-cart-foot" id="cart-foot" style="display:none">
+    <div class="nm-cart-confirm-note" id="cart-confirm-note">
+      ⏳ <strong>Awaiting partner confirmation.</strong> Once the partner confirms availability on their dashboard, the "Pay Deposit" button will unlock and you can secure your booking.
+    </div>
+    <div class="nm-cart-summary" id="cart-summary"></div>
+    <button class="nm-btn-checkout" id="cart-checkout-btn" onclick="openCheckout()">
+      💳 Pay Deposit to Secure Booking
+    </button>
+    <p style="font-size:.72rem;color:var(--text-muted);text-align:center;margin-top:8px">Secure payment powered by Stripe · SSL encrypted</p>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="nm-checkout-modal" id="checkout-modal">
+  <div class="nm-checkout-bg" onclick="closeCheckout()"></div>
+  <div class="nm-checkout-box" id="checkout-box">
+    <div class="nm-checkout-header">
+      <h2>💳 Secure Checkout</h2>
+      <button class="nm-checkout-close" onclick="closeCheckout()">✕</button>
+    </div>
+    <div class="nm-checkout-body" id="checkout-body"></div>
+  </div>
+</div>
+</body>
+</html>
